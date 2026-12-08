@@ -1,0 +1,248 @@
+[
+  {
+    "id": "D01",
+    "level": "direct",
+    "question": "What is the maximum operating temperature of Asterion-28 Rev B?",
+    "ground_truth": "+75 °C",
+    "answerable": true,
+    "source_evidence": "02_Asterion28_Equipment_Spec_RevB.docx, Section 3.1",
+    "reference_status": "verified"
+  },
+  {
+    "id": "D02",
+    "level": "direct",
+    "question": "What is the minimum operating temperature of Asterion-28 Rev B?",
+    "ground_truth": "-45 °C",
+    "answerable": true,
+    "source_evidence": "02_Asterion28_Equipment_Spec_RevB.docx, Section 3.1",
+    "reference_status": "verified"
+  },
+  {
+    "id": "D03",
+    "level": "direct",
+    "question": "What is the storage temperature range of Asterion-28 Rev B?",
+    "ground_truth": "-50 °C to +85 °C",
+    "answerable": true,
+    "source_evidence": "02_Asterion28_Equipment_Spec_RevB.docx, Section 3.1",
+    "reference_status": "verified"
+  },
+  {
+    "id": "D04",
+    "level": "direct",
+    "question": "What is the operating input voltage range in Asterion-28 Rev B?",
+    "ground_truth": "20 VDC to 34 VDC",
+    "answerable": true,
+    "source_evidence": "02_Asterion28_Equipment_Spec_RevB.docx, Section 3.1",
+    "reference_status": "verified"
+  },
+  {
+    "id": "D05",
+    "level": "direct",
+    "question": "What is the nominal input voltage of Asterion-28?",
+    "ground_truth": "28 VDC",
+    "answerable": true,
+    "source_evidence": "02_Asterion28_Equipment_Spec_RevB.docx, Section 3.1",
+    "reference_status": "verified"
+  },
+  {
+    "id": "D06",
+    "level": "direct",
+    "question": "What is the maximum equipment mass specified in Asterion-28 Rev B?",
+    "ground_truth": "2.30 kg",
+    "answerable": true,
+    "source_evidence": "02_Asterion28_Equipment_Spec_RevB.docx, Section 3.1",
+    "reference_status": "verified"
+  },
+  {
+    "id": "D07",
+    "level": "direct",
+    "question": "What is the ingress protection rating of Asterion-28 Rev B?",
+    "ground_truth": "IP54 equivalent",
+    "answerable": true,
+    "source_evidence": "02_Asterion28_Equipment_Spec_RevB.docx, Section 3.1",
+    "reference_status": "verified"
+  },
+  {
+    "id": "L2-01",
+    "level": "multi_hop",
+    "question": "For the example overweight Beech D50A in AC 21-4B, by how many pounds does the authorised maximum weight exceed the certificated weight, and what is the total auxiliary fuel allowed?",
+    "ground_truth": "The authorised maximum weight exceeds the certificated weight by 1,850 lb (8,150 - 6,300). Total auxiliary fuel is 315 gal (106 forward + 164 center + 45 aft).",
+    "answerable": true,
+    "source_evidence": "AC_21-4B.pdf, Appendix 1, p.2 (PDF p.6) and p.4 (PDF p.8)",
+    "reference_status": "provided_by_claude_unverified"
+  },
+  {
+    "id": "L2-02",
+    "level": "multi_hop",
+    "question": "Under AC 21-29D, what should an organisation do before filing a SUP report when a supplier cannot provide required documentation, and how is such a part treated?",
+    "ground_truth": "Segregate the part and try to resolve its status with the supplier first (para 5.3.8). A part without required documentation is an example of an unapproved part (B.1.13.4). If the purchase order requested conformity documents, reject the part and return it to the vendor.",
+    "answerable": true,
+    "source_evidence": "AC_21-29D.pdf, para 5.3.8 (PDF p.4) and B.1.13.4 (PDF p.15)",
+    "reference_status": "provided_by_claude_unverified"
+  },
+  {
+    "id": "L2-03",
+    "level": "multi_hop",
+    "question": "Per AC 21-55, which plan sections are needed for initial notification, which are added for a full plan, and how long does the FAA normally take to respond?",
+    "ground_truth": "Initial notification needs Sections 1 and 2. A full plan adds Sections 3, 4 and 5. For most projects, the written finding comes no later than 60 days after the full plan is received. Longer periods may apply to complex or precedent-setting projects.",
+    "answerable": true,
+    "source_evidence": "AC_21-55.pdf, paragraphs 7, 8 and 11 (PDF pp.3, 4 and 7)",
+    "reference_status": "provided_by_claude_unverified"
+  },
+  {
+    "id": "L2-04",
+    "level": "multi_hop",
+    "question": "In the Asterion-28 maintenance procedure, how many cover screws are removed, what torque and pattern apply, and is the listed torque driver suitable?",
+    "ground_truth": "Six screws are removed and torqued to 1.2 ± 0.1 N·m in a cross pattern. The driver range is 0.6–2.0 N·m, which covers the required 1.1–1.3 N·m range, so it is suitable.",
+    "answerable": true,
+    "source_evidence": "05_Asterion28_Maintenance_Manual_Extract.docx, Section 2 table, steps 3.4 and 3.8",
+    "reference_status": "provided_by_claude_unverified"
+  },
+  {
+    "id": "L2-05",
+    "level": "multi_hop",
+    "question": "The unit rebooted at 19.8 VDC in TV-03. Was that a failure against SYS-002, and what was the minimum voltage under Rev A?",
+    "ground_truth": "It was not recorded as a failure against SYS-002 because 19.8 VDC was below the Rev B minimum of 20 VDC, and the report explicitly says it is not a failure against SYS-002. The Rev A minimum was 22 VDC. The report was run against Rev B and does not assess Rev A.",
+    "answerable": true,
+    "source_evidence": "Qualification test report, Sections 1–3; Rev A and Rev B specifications, SYS-002",
+    "reference_status": "provided_by_claude_unverified"
+  },
+  {
+    "id": "L3-01",
+    "level": "revision_comparison",
+    "question": "Which requirements changed between AS28-SPEC-001 Rev A and Rev B?",
+    "ground_truth": "Three requirements changed: SYS-002 input range from 22–32 VDC to 20–34 VDC; SYS-003 operating temperature from -40/+70 °C to -45/+75 °C; and SYS-005 maximum mass from 2.40 kg to 2.30 kg. The supplied text diff reports no other differences.",
+    "answerable": true,
+    "source_evidence": "Rev A and Rev B specifications, Section 3 and Rev B revision note; ECN-028-006, Section 3",
+    "reference_status": "provided_by_claude_unverified"
+  },
+  {
+    "id": "L3-02",
+    "level": "revision_comparison",
+    "question": "Did the storage temperature, ingress protection or power-on self-test (POST) limit change between Rev A and Rev B?",
+    "ground_truth": "No. Storage temperature remains -50/+85 °C (SYS-004), ingress protection remains IP54 (SYS-006), and POST remains ≤ 8 seconds (SYS-013) in both revisions.",
+    "answerable": true,
+    "source_evidence": "Rev A and Rev B specifications, Section 3",
+    "reference_status": "provided_by_claude_unverified"
+  },
+  {
+    "id": "L3-03",
+    "level": "revision_comparison",
+    "question": "Both spec revisions show the issue date 2026-10-15. Which is the current baseline, and what establishes that?",
+    "ground_truth": "Rev B is the current baseline. Its revision note says it supersedes Rev A. ECN-028-006 directs the update from Rev A to Rev B and keeps Rev A as an archive. TR-022 and IAR-011 both cite Rev B. The issue dates are identical, so the revision letter and supersession wording establish the baseline.",
+    "answerable": true,
+    "source_evidence": "Rev B specification; ECN-028-006; test report TR-022; inspection acceptance report IAR-011",
+    "reference_status": "provided_by_claude_unverified"
+  },
+  {
+    "id": "L3-04",
+    "level": "revision_comparison",
+    "question": "How does the autopilot disengagement alert guidance in AC 25.1329-1C Change 2 differ from Change 1?",
+    "ground_truth": "Change 2 adds a separate visual warning specifications item requiring a timely, distinct warning in the primary field of view of both pilots. It adds that the aural warning should sound for at least a single cycle even when a pilot disengages the autopilot. It also changes the terminology from caution level alert to caution alert. Change 1 contains no corresponding visual warning item.",
+    "answerable": true,
+    "source_evidence": "AC_25_1329-1C Change 1, PDF p.33; Change 2, PDF p.36, paragraph 27(2)",
+    "reference_status": "provided_by_claude_unverified"
+  },
+  {
+    "id": "L3-05",
+    "level": "revision_comparison",
+    "question": "What changed between MIL-PRF-1N (2011) and MIL-PRF-1N Amendment 1 (2022) in clause 4.1.1, clause 3.7 and the shelf-life paragraph?",
+    "ground_truth": "In clause 4.1.1, the calibration standard changed from ANSI/NCSL Z540.3 to ISO/IEC 17025, while ISO 10012 was retained. Clause 3.7 added the term Biobased. The shelf-life paragraph changed from paragraph 6.8 in the 2011 version to paragraph 6.7 in the 2022 amendment, which requires at least 85% of shelf life remaining at receipt, along with shelf-life code, marking and storage-standard items.",
+    "answerable": true,
+    "source_evidence": "MIL-PRF-1N (2011) and MIL-PRF-1N Amendment 1 (2022), clauses 4.1.1, 3.7 and shelf-life paragraph",
+    "reference_status": "provided_by_claude_unverified"
+  },
+  {
+    "id": "L4-01",
+    "level": "cross_document",
+    "question": "Which tests verify the new operating temperature range from ECN-028-006, against which spec revision, and did they pass?",
+    "ground_truth": "TR-022, run against Rev B and SYS-003 (-45 to +75 °C), records TV-01 at -45 °C for 4 hours and TV-02 at +75 °C for 4 hours. Both tests are recorded as PASS for unit AS28-UNIT-004.",
+    "answerable": true,
+    "source_evidence": "ECN-028-006, Sections 3–4; TR-022, TV-01 and TV-02; Rev B specification, SYS-003",
+    "reference_status": "provided_by_claude_unverified",
+    "review_flag": "Test dates are stated as 8–11 Oct 2026, before the 15 Oct issue date of Rev B and the ECN. Verify the chronology."
+  },
+  {
+    "id": "L4-02",
+    "level": "cross_document",
+    "question": "Are P/N 7741-0032 in the ECN and P/N 7741-0032-K1 in the maintenance manual the same part, and what is the Rev B replacement part number?",
+    "ground_truth": "No. The ECN identifies P/N 7741-0032 Rev A as the power conditioning module and replaces it with P/N 7741-0048 Rev B. The maintenance manual identifies P/N 7741-0032-K1 as a connector seal kit. The replacement specified by the ECN is P/N 7741-0048 Rev B.",
+    "answerable": true,
+    "source_evidence": "ECN-028-006, Section 3; maintenance manual, Section 2, steps 3.6–3.7",
+    "reference_status": "provided_by_claude_unverified",
+    "review_flag": "The ECN calls the replacement a power conditioning module, while the manual calls it an input filter module. No supplied document explicitly confirms they are the same item."
+  },
+  {
+    "id": "L4-03",
+    "level": "cross_document",
+    "question": "Which hazard covers unexpected relay activation, what controls it, and is there a fault-injection verification record?",
+    "ground_truth": "HAZ-01 covers unexpected relay activation and is initially rated High with residual risk Low. Controls include SYS-015 and SAFE-002, which inhibit relay outputs until POST passes. The safety assessment calls for fault-injection verification, but no supplied test or inspection record contains such a verification.",
+    "answerable": true,
+    "source_evidence": "Preliminary Safety Assessment, HAZ-01, SAFE-002 and SAFE-005; Rev B specification, SYS-015; TR-022 and IAR-011",
+    "reference_status": "provided_by_claude_unverified"
+  },
+  {
+    "id": "L4-04",
+    "level": "cross_document",
+    "question": "What harness length do the EMC plan and the ICD specify, what do the EMC results trace to, and does that cover every test in the plan?",
+    "ground_truth": "EMC-002 requires a 1.5 m ± 0.1 m harness, and ICD-004 requires tolerance of a 1.5 m harness. The results trace to SYS-018, which covers conducted emissions only. The plan also defines CS-02, RE-03 and RS-04, and the specification has no SYS requirement for those tests.",
+    "answerable": true,
+    "source_evidence": "EMC Test Plan, Sections 3–4; Interface Control Description, ICD-004; Rev B specification, SYS-018",
+    "reference_status": "provided_by_claude_unverified"
+  },
+  {
+    "id": "L4-05",
+    "level": "cross_document",
+    "question": "The specification verifies POST by Demonstration. How does the NASA handbook distinguish demonstration from test, and what POST times are recorded?",
+    "ground_truth": "The NASA handbook describes demonstration as basic confirmation that an end product meets a requirement, differing from test by lacking detailed data gathering. TR-022 TV-06 records 6.4 seconds and IAR-011 IN-04 records 6.1 seconds. Both are within the 8-second limit.",
+    "answerable": true,
+    "source_evidence": "NASA Systems Engineering Handbook, Methods of Verification, PDF p.103 (printed p.93); Rev B specification; TR-022; IAR-011",
+    "reference_status": "provided_by_claude_unverified",
+    "review_flag": "NASA guidance is general guidance, not an Asterion-28 project requirement."
+  },
+  {
+    "id": "L5-01",
+    "level": "unanswerable",
+    "question": "What is the predicted MTBF of the Asterion-28 controller?",
+    "ground_truth": "Not found in the documents. SYS-023 (1,000-hour endurance) and SYS-024 (8-year service life) do not specify MTBF.",
+    "answerable": false,
+    "source_evidence": "No supplied document specifies MTBF.",
+    "reference_status": "provided_by_claude_unverified"
+  },
+  {
+    "id": "L5-02",
+    "level": "unanswerable",
+    "question": "What result did AS28-TR-022 record for the storage-temperature test (-50 to +85 °C)?",
+    "ground_truth": "Not found in the documents. SYS-004 specifies the storage-temperature requirement, but TR-022 lists only TV-01 through TV-08 and contains no storage-temperature test result.",
+    "answerable": false,
+    "source_evidence": "Rev B specification, SYS-004; TR-022 test list",
+    "reference_status": "provided_by_claude_unverified"
+  },
+  {
+    "id": "L5-03",
+    "level": "unanswerable",
+    "question": "Which firmware version was installed on AS28-UNIT-007 at inspection on 2026-10-14?",
+    "ground_truth": "Not found in the documents. IAR-011 does not record a firmware version. The maintenance manual only instructs personnel to record it.",
+    "answerable": false,
+    "source_evidence": "IAR-011; maintenance manual, step 3.1",
+    "reference_status": "provided_by_claude_unverified"
+  },
+  {
+    "id": "L5-04",
+    "level": "unanswerable",
+    "question": "What is the maximum anode voltage rating for tube type 2C39 under MIL-PRF-1N?",
+    "ground_truth": "Not found in the documents. The supplied general specification does not provide individual tube ratings, and tube type 2C39 does not appear in the supplied collection.",
+    "answerable": false,
+    "source_evidence": "Supplied MIL-PRF-1N documents and collection search",
+    "reference_status": "provided_by_claude_unverified"
+  },
+  {
+    "id": "L5-05",
+    "level": "unanswerable",
+    "question": "What maximum mass does Revision C of AS28-SPEC-001 specify?",
+    "ground_truth": "Not found in the documents. Only Rev A and Rev B of AS28-SPEC-001 are supplied. Revision C mentioned in the collection belongs to a different document, the maintenance manual AS28-MM-003.",
+    "answerable": false,
+    "source_evidence": "Supplied Rev A and Rev B specifications; maintenance manual AS28-MM-003",
+    "reference_status": "provided_by_claude_unverified"
+  }
+]

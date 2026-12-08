@@ -84,3 +84,4 @@ def store_chunks(
 
     print("Stored chunks:", total)
     print("Collection total records:", collection_v2.count())
+    

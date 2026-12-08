@@ -1,0 +1,2230 @@
+[
+    {
+        "question_id": "D01",
+        "question": "What is the maximum operating temperature of Asterion-28 Rev B?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c_chunk_000006",
+                "text": "Item | Before (Rev A) | After (Rev B) | Affected requirement\nOperating temperature | -40 °C to +70 °C | -45 °C to +75 °C | SYS-003\nInput voltage | 22–32 VDC | 20–34 VDC | SYS-002\nMaximum mass | 2.40 kg | 2.30 kg | SYS-005\nPower conditioning module | P/N 7741-0032 Rev A | P/N 7741-0048 Rev B | SYS-002",
+                "metadata": {
+                    "content_type": "table",
+                    "document_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c",
+                    "source_file": "04_ECN_028_006_Asterion28.docx",
+                    "file_type": "docx",
+                    "section": "3. Change impact",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\04_ECN_028_006_Asterion28.docx"
+                },
+                "rrf_score": 0.03278688524590164,
+                "semantic_distance": 384.50341796875,
+                "bm25_score": 25.288136958749025
+            },
+            {
+                "chunk_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a_chunk_000007",
+                "text": "Parameter | Requirement / limit | Verification\nNominal input voltage | 28 VDC | Inspection / test\nOperating input range | 22 VDC to 32 VDC | Test\nOperating ambient temperature | -40 °C to +70 °C | Environmental test\nStorage temperature | -50 °C to +85 °C | Environmental test\nMaximum mass | 2.40 kg | Inspection\nIngress protection | IP54 equivalent | Inspection / test\nPower-on self-test | ≤ 8 seconds | Demonstration",
+                "metadata": {
+                    "source_file": "01_Asterion28_Equipment_Spec_RevA.docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "file_type": "docx",
+                    "document_name": "data/documents\\01_Asterion28_Equipment_Spec_RevA.docx",
+                    "section": "3.1 Electrical and environmental limits",
+                    "document_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a",
+                    "content_type": "table"
+                },
+                "rrf_score": 0.031009615384615385,
+                "semantic_distance": 386.3529968261719,
+                "bm25_score": 15.79264054513423
+            },
+            {
+                "chunk_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3_chunk_000007",
+                "text": "Parameter | Requirement / limit | Verification\nNominal input voltage | 28 VDC | Inspection / test\nOperating input range | 20 VDC to 34 VDC | Test\nOperating ambient temperature | -45 °C to +75 °C | Environmental test\nStorage temperature | -50 °C to +85 °C | Environmental test\nMaximum mass | 2.30 kg | Inspection\nIngress protection | IP54 equivalent | Inspection / test\nPower-on self-test | ≤ 8 seconds | Demonstration",
+                "metadata": {
+                    "document_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3",
+                    "source_file": "02_Asterion28_Equipment_Spec_RevB.docx",
+                    "file_type": "docx",
+                    "section": "3.1 Electrical and environmental limits",
+                    "content_type": "table",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\02_Asterion28_Equipment_Spec_RevB.docx"
+                },
+                "rrf_score": 0.030536130536130537,
+                "semantic_distance": 386.4847106933594,
+                "bm25_score": 15.79264054513423
+            },
+            {
+                "chunk_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3_chunk_000011",
+                "text": "5. Acceptance\nA unit is acceptable when all safety-critical requirements pass, all other requirements pass or have an approved deviation, and the verification record is signed by Quality Engineering.\nRevision note: Revision B supersedes Rev A. Changes: operating range is now -45 °C to +75 °C; maximum mass is now 2.30 kg; input range is now 20–34 VDC. These changes are fictional and are intended for revision-aware retrieval exercises.",
+                "metadata": {
+                    "section": "5. Acceptance",
+                    "source_file": "02_Asterion28_Equipment_Spec_RevB.docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\02_Asterion28_Equipment_Spec_RevB.docx",
+                    "file_type": "docx",
+                    "document_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3"
+                },
+                "rrf_score": 0.029418126757516764,
+                "semantic_distance": 387.23712158203125,
+                "bm25_score": 15.665490265857969
+            },
+            {
+                "chunk_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a_chunk_000004",
+                "text": "2. Applicable documents\nICD-028 Rev B — Asterion-28 Interface Control Description (synthetic).\nEMC-TP-014 Rev A — Electromagnetic Compatibility Test Plan (synthetic).\nQTP-028 Rev A — Qualification Test Procedure (synthetic).",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\01_Asterion28_Equipment_Spec_RevA.docx",
+                    "source_file": "01_Asterion28_Equipment_Spec_RevA.docx",
+                    "file_type": "docx",
+                    "document_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a",
+                    "section": "2. Applicable documents"
+                },
+                "rrf_score": 0.016129032258064516,
+                "semantic_distance": null,
+                "bm25_score": 20.85626288101175
+            }
+        ]
+    },
+    {
+        "question_id": "D02",
+        "question": "What is the minimum operating temperature of Asterion-28 Rev B?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c_chunk_000006",
+                "text": "Item | Before (Rev A) | After (Rev B) | Affected requirement\nOperating temperature | -40 °C to +70 °C | -45 °C to +75 °C | SYS-003\nInput voltage | 22–32 VDC | 20–34 VDC | SYS-002\nMaximum mass | 2.40 kg | 2.30 kg | SYS-005\nPower conditioning module | P/N 7741-0032 Rev A | P/N 7741-0048 Rev B | SYS-002",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\04_ECN_028_006_Asterion28.docx",
+                    "section": "3. Change impact",
+                    "content_type": "table",
+                    "file_type": "docx",
+                    "source_file": "04_ECN_028_006_Asterion28.docx",
+                    "document_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c"
+                },
+                "rrf_score": 0.03278688524590164,
+                "semantic_distance": 380.90997314453125,
+                "bm25_score": 21.661544949962657
+            },
+            {
+                "chunk_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c_chunk_000007",
+                "text": "4. Required actions\nUpdate AS28-SPEC-001 from Rev A to Rev B.\nRepeat low- and high-temperature qualification tests.\nUpdate the bill of materials and maintenance parts list.\nRetain Rev A as an archived baseline; do not overwrite historical test evidence.",
+                "metadata": {
+                    "document_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c",
+                    "file_type": "docx",
+                    "document_name": "data/documents\\04_ECN_028_006_Asterion28.docx",
+                    "section": "4. Required actions",
+                    "source_file": "04_ECN_028_006_Asterion28.docx",
+                    "pipeline_version": "section_chunker_v1"
+                },
+                "rrf_score": 0.03128054740957967,
+                "semantic_distance": 382.180908203125,
+                "bm25_score": 13.443539083071025
+            },
+            {
+                "chunk_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a_chunk_000007",
+                "text": "Parameter | Requirement / limit | Verification\nNominal input voltage | 28 VDC | Inspection / test\nOperating input range | 22 VDC to 32 VDC | Test\nOperating ambient temperature | -40 °C to +70 °C | Environmental test\nStorage temperature | -50 °C to +85 °C | Environmental test\nMaximum mass | 2.40 kg | Inspection\nIngress protection | IP54 equivalent | Inspection / test\nPower-on self-test | ≤ 8 seconds | Demonstration",
+                "metadata": {
+                    "content_type": "table",
+                    "document_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a",
+                    "pipeline_version": "section_chunker_v1",
+                    "section": "3.1 Electrical and environmental limits",
+                    "document_name": "data/documents\\01_Asterion28_Equipment_Spec_RevA.docx",
+                    "file_type": "docx",
+                    "source_file": "01_Asterion28_Equipment_Spec_RevA.docx"
+                },
+                "rrf_score": 0.03036576949620428,
+                "semantic_distance": 383.94195556640625,
+                "bm25_score": 12.261408120788449
+            },
+            {
+                "chunk_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3_chunk_000007",
+                "text": "Parameter | Requirement / limit | Verification\nNominal input voltage | 28 VDC | Inspection / test\nOperating input range | 20 VDC to 34 VDC | Test\nOperating ambient temperature | -45 °C to +75 °C | Environmental test\nStorage temperature | -50 °C to +85 °C | Environmental test\nMaximum mass | 2.30 kg | Inspection\nIngress protection | IP54 equivalent | Inspection / test\nPower-on self-test | ≤ 8 seconds | Demonstration",
+                "metadata": {
+                    "file_type": "docx",
+                    "document_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\02_Asterion28_Equipment_Spec_RevB.docx",
+                    "section": "3.1 Electrical and environmental limits",
+                    "source_file": "02_Asterion28_Equipment_Spec_RevB.docx",
+                    "content_type": "table"
+                },
+                "rrf_score": 0.02967032967032967,
+                "semantic_distance": 384.05889892578125,
+                "bm25_score": 12.261408120788449
+            },
+            {
+                "chunk_id": "122b1f4571ed4982d700e2fcae3077c08e83178c097f72d343232a5fe66cdfc0_chunk_000006",
+                "text": "3. Deviations and observations\nNo safety-critical deviations were recorded. During TV-03, the unit rebooted once at 19.8 VDC, which is below the Rev B minimum operating voltage of 20 VDC. The observation is not a failure against SYS-002.",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "section": "3. Deviations and observations",
+                    "source_file": "03_Asterion28_Qualification_Test_Report.docx",
+                    "document_id": "122b1f4571ed4982d700e2fcae3077c08e83178c097f72d343232a5fe66cdfc0",
+                    "file_type": "docx",
+                    "document_name": "data/documents\\03_Asterion28_Qualification_Test_Report.docx"
+                },
+                "rrf_score": 0.016129032258064516,
+                "semantic_distance": null,
+                "bm25_score": 21.17587598380073
+            }
+        ]
+    },
+    {
+        "question_id": "D03",
+        "question": "What is the storage temperature range of Asterion-28 Rev B?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c_chunk_000006",
+                "text": "Item | Before (Rev A) | After (Rev B) | Affected requirement\nOperating temperature | -40 °C to +70 °C | -45 °C to +75 °C | SYS-003\nInput voltage | 22–32 VDC | 20–34 VDC | SYS-002\nMaximum mass | 2.40 kg | 2.30 kg | SYS-005\nPower conditioning module | P/N 7741-0032 Rev A | P/N 7741-0048 Rev B | SYS-002",
+                "metadata": {
+                    "content_type": "table",
+                    "source_file": "04_ECN_028_006_Asterion28.docx",
+                    "document_name": "data/documents\\04_ECN_028_006_Asterion28.docx",
+                    "section": "3. Change impact",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c",
+                    "file_type": "docx"
+                },
+                "rrf_score": 0.032266458495966696,
+                "semantic_distance": 383.4715881347656,
+                "bm25_score": 17.69775271812163
+            },
+            {
+                "chunk_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a_chunk_000007",
+                "text": "Parameter | Requirement / limit | Verification\nNominal input voltage | 28 VDC | Inspection / test\nOperating input range | 22 VDC to 32 VDC | Test\nOperating ambient temperature | -40 °C to +70 °C | Environmental test\nStorage temperature | -50 °C to +85 °C | Environmental test\nMaximum mass | 2.40 kg | Inspection\nIngress protection | IP54 equivalent | Inspection / test\nPower-on self-test | ≤ 8 seconds | Demonstration",
+                "metadata": {
+                    "content_type": "table",
+                    "document_name": "data/documents\\01_Asterion28_Equipment_Spec_RevA.docx",
+                    "source_file": "01_Asterion28_Equipment_Spec_RevA.docx",
+                    "section": "3.1 Electrical and environmental limits",
+                    "document_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a",
+                    "file_type": "docx",
+                    "pipeline_version": "section_chunker_v1"
+                },
+                "rrf_score": 0.03125,
+                "semantic_distance": 385.3759460449219,
+                "bm25_score": 15.224735676741876
+            },
+            {
+                "chunk_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c_chunk_000007",
+                "text": "4. Required actions\nUpdate AS28-SPEC-001 from Rev A to Rev B.\nRepeat low- and high-temperature qualification tests.\nUpdate the bill of materials and maintenance parts list.\nRetain Rev A as an archived baseline; do not overwrite historical test evidence.",
+                "metadata": {
+                    "document_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c",
+                    "document_name": "data/documents\\04_ECN_028_006_Asterion28.docx",
+                    "section": "4. Required actions",
+                    "file_type": "docx",
+                    "source_file": "04_ECN_028_006_Asterion28.docx",
+                    "pipeline_version": "section_chunker_v1"
+                },
+                "rrf_score": 0.030834914611005692,
+                "semantic_distance": 383.9645690917969,
+                "bm25_score": 13.443539083071025
+            },
+            {
+                "chunk_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3_chunk_000007",
+                "text": "Parameter | Requirement / limit | Verification\nNominal input voltage | 28 VDC | Inspection / test\nOperating input range | 20 VDC to 34 VDC | Test\nOperating ambient temperature | -45 °C to +75 °C | Environmental test\nStorage temperature | -50 °C to +85 °C | Environmental test\nMaximum mass | 2.30 kg | Inspection\nIngress protection | IP54 equivalent | Inspection / test\nPower-on self-test | ≤ 8 seconds | Demonstration",
+                "metadata": {
+                    "source_file": "02_Asterion28_Equipment_Spec_RevB.docx",
+                    "document_name": "data/documents\\02_Asterion28_Equipment_Spec_RevB.docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "section": "3.1 Electrical and environmental limits",
+                    "document_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3",
+                    "file_type": "docx",
+                    "content_type": "table"
+                },
+                "rrf_score": 0.03076923076923077,
+                "semantic_distance": 385.4942321777344,
+                "bm25_score": 15.224735676741876
+            },
+            {
+                "chunk_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3_chunk_000011",
+                "text": "5. Acceptance\nA unit is acceptable when all safety-critical requirements pass, all other requirements pass or have an approved deviation, and the verification record is signed by Quality Engineering.\nRevision note: Revision B supersedes Rev A. Changes: operating range is now -45 °C to +75 °C; maximum mass is now 2.30 kg; input range is now 20–34 VDC. These changes are fictional and are intended for revision-aware retrieval exercises.",
+                "metadata": {
+                    "file_type": "docx",
+                    "section": "5. Acceptance",
+                    "source_file": "02_Asterion28_Equipment_Spec_RevB.docx",
+                    "document_name": "data/documents\\02_Asterion28_Equipment_Spec_RevB.docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3"
+                },
+                "rrf_score": 0.030303030303030304,
+                "semantic_distance": 385.57330322265625,
+                "bm25_score": 14.474509108653828
+            }
+        ]
+    },
+    {
+        "question_id": "D04",
+        "question": "What is the operating input voltage range in Asterion-28 Rev B?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c_chunk_000006",
+                "text": "Item | Before (Rev A) | After (Rev B) | Affected requirement\nOperating temperature | -40 °C to +70 °C | -45 °C to +75 °C | SYS-003\nInput voltage | 22–32 VDC | 20–34 VDC | SYS-002\nMaximum mass | 2.40 kg | 2.30 kg | SYS-005\nPower conditioning module | P/N 7741-0032 Rev A | P/N 7741-0048 Rev B | SYS-002",
+                "metadata": {
+                    "section": "3. Change impact",
+                    "source_file": "04_ECN_028_006_Asterion28.docx",
+                    "file_type": "docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c",
+                    "document_name": "data/documents\\04_ECN_028_006_Asterion28.docx",
+                    "content_type": "table"
+                },
+                "rrf_score": 0.03278688524590164,
+                "semantic_distance": 382.24444580078125,
+                "bm25_score": 25.41810135590297
+            },
+            {
+                "chunk_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a_chunk_000007",
+                "text": "Parameter | Requirement / limit | Verification\nNominal input voltage | 28 VDC | Inspection / test\nOperating input range | 22 VDC to 32 VDC | Test\nOperating ambient temperature | -40 °C to +70 °C | Environmental test\nStorage temperature | -50 °C to +85 °C | Environmental test\nMaximum mass | 2.40 kg | Inspection\nIngress protection | IP54 equivalent | Inspection / test\nPower-on self-test | ≤ 8 seconds | Demonstration",
+                "metadata": {
+                    "document_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a",
+                    "content_type": "table",
+                    "document_name": "data/documents\\01_Asterion28_Equipment_Spec_RevA.docx",
+                    "file_type": "docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "source_file": "01_Asterion28_Equipment_Spec_RevA.docx",
+                    "section": "3.1 Electrical and environmental limits"
+                },
+                "rrf_score": 0.03128054740957967,
+                "semantic_distance": 383.7566223144531,
+                "bm25_score": 19.75932567562464
+            },
+            {
+                "chunk_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3_chunk_000007",
+                "text": "Parameter | Requirement / limit | Verification\nNominal input voltage | 28 VDC | Inspection / test\nOperating input range | 20 VDC to 34 VDC | Test\nOperating ambient temperature | -45 °C to +75 °C | Environmental test\nStorage temperature | -50 °C to +85 °C | Environmental test\nMaximum mass | 2.30 kg | Inspection\nIngress protection | IP54 equivalent | Inspection / test\nPower-on self-test | ≤ 8 seconds | Demonstration",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "file_type": "docx",
+                    "document_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3",
+                    "source_file": "02_Asterion28_Equipment_Spec_RevB.docx",
+                    "section": "3.1 Electrical and environmental limits",
+                    "document_name": "data/documents\\02_Asterion28_Equipment_Spec_RevB.docx",
+                    "content_type": "table"
+                },
+                "rrf_score": 0.030798389007344232,
+                "semantic_distance": 383.9069519042969,
+                "bm25_score": 19.75932567562464
+            },
+            {
+                "chunk_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3_chunk_000011",
+                "text": "5. Acceptance\nA unit is acceptable when all safety-critical requirements pass, all other requirements pass or have an approved deviation, and the verification record is signed by Quality Engineering.\nRevision note: Revision B supersedes Rev A. Changes: operating range is now -45 °C to +75 °C; maximum mass is now 2.30 kg; input range is now 20–34 VDC. These changes are fictional and are intended for revision-aware retrieval exercises.",
+                "metadata": {
+                    "document_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\02_Asterion28_Equipment_Spec_RevB.docx",
+                    "file_type": "docx",
+                    "source_file": "02_Asterion28_Equipment_Spec_RevB.docx",
+                    "section": "5. Acceptance"
+                },
+                "rrf_score": 0.016129032258064516,
+                "semantic_distance": null,
+                "bm25_score": 21.56800684342004
+            },
+            {
+                "chunk_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a_chunk_000004",
+                "text": "2. Applicable documents\nICD-028 Rev B — Asterion-28 Interface Control Description (synthetic).\nEMC-TP-014 Rev A — Electromagnetic Compatibility Test Plan (synthetic).\nQTP-028 Rev A — Qualification Test Procedure (synthetic).",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\01_Asterion28_Equipment_Spec_RevA.docx",
+                    "source_file": "01_Asterion28_Equipment_Spec_RevA.docx",
+                    "file_type": "docx",
+                    "document_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a",
+                    "section": "2. Applicable documents"
+                },
+                "rrf_score": 0.015873015873015872,
+                "semantic_distance": null,
+                "bm25_score": 20.85626288101175
+            }
+        ]
+    },
+    {
+        "question_id": "D05",
+        "question": "What is the nominal input voltage of Asterion-28?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a_chunk_000007",
+                "text": "Parameter | Requirement / limit | Verification\nNominal input voltage | 28 VDC | Inspection / test\nOperating input range | 22 VDC to 32 VDC | Test\nOperating ambient temperature | -40 °C to +70 °C | Environmental test\nStorage temperature | -50 °C to +85 °C | Environmental test\nMaximum mass | 2.40 kg | Inspection\nIngress protection | IP54 equivalent | Inspection / test\nPower-on self-test | ≤ 8 seconds | Demonstration",
+                "metadata": {
+                    "document_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\01_Asterion28_Equipment_Spec_RevA.docx",
+                    "file_type": "docx",
+                    "section": "3.1 Electrical and environmental limits",
+                    "content_type": "table",
+                    "source_file": "01_Asterion28_Equipment_Spec_RevA.docx"
+                },
+                "rrf_score": 0.032018442622950824,
+                "semantic_distance": 416.194091796875,
+                "bm25_score": 15.53955617486318
+            },
+            {
+                "chunk_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3_chunk_000007",
+                "text": "Parameter | Requirement / limit | Verification\nNominal input voltage | 28 VDC | Inspection / test\nOperating input range | 20 VDC to 34 VDC | Test\nOperating ambient temperature | -45 °C to +75 °C | Environmental test\nStorage temperature | -50 °C to +85 °C | Environmental test\nMaximum mass | 2.30 kg | Inspection\nIngress protection | IP54 equivalent | Inspection / test\nPower-on self-test | ≤ 8 seconds | Demonstration",
+                "metadata": {
+                    "file_type": "docx",
+                    "section": "3.1 Electrical and environmental limits",
+                    "content_type": "table",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3",
+                    "source_file": "02_Asterion28_Equipment_Spec_RevB.docx",
+                    "document_name": "data/documents\\02_Asterion28_Equipment_Spec_RevB.docx"
+                },
+                "rrf_score": 0.0315136476426799,
+                "semantic_distance": 416.3339538574219,
+                "bm25_score": 15.53955617486318
+            },
+            {
+                "chunk_id": "f7ee25421615dab5d0837ae1761883394a25bce5fe23e8e5d9ae11ea8b01b304_chunk_000005",
+                "text": "Item | Limit\nInput supply | 24 VDC nominal; 20–30 VDC permitted\nAmbient temperature | -20 °C to +55 °C\nMaximum continuous current | 12 A\nFuse rating | 15 A time-delay",
+                "metadata": {
+                    "document_name": "data/documents\\10_Legacy_APU_Manual_Extract_OCR_Test.docx",
+                    "section": "2. Operating limits",
+                    "content_type": "table",
+                    "document_id": "f7ee25421615dab5d0837ae1761883394a25bce5fe23e8e5d9ae11ea8b01b304",
+                    "file_type": "docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "source_file": "10_Legacy_APU_Manual_Extract_OCR_Test.docx"
+                },
+                "rrf_score": 0.03007688828584351,
+                "semantic_distance": 416.99041748046875,
+                "bm25_score": 12.551763426977027
+            },
+            {
+                "chunk_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a_chunk_000003",
+                "text": "1. Purpose and scope\nThis fictional specification defines functional, electrical, mechanical, environmental, safety and verification requirements for the Asterion-28 controller used in a laboratory ground-support test rig.",
+                "metadata": {
+                    "section": "1. Purpose and scope",
+                    "file_type": "docx",
+                    "document_name": "data/documents\\01_Asterion28_Equipment_Spec_RevA.docx",
+                    "document_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a",
+                    "pipeline_version": "section_chunker_v1",
+                    "source_file": "01_Asterion28_Equipment_Spec_RevA.docx"
+                },
+                "rrf_score": 0.01639344262295082,
+                "semantic_distance": 415.73968505859375,
+                "bm25_score": 0.0
+            },
+            {
+                "chunk_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3_chunk_000003",
+                "text": "1. Purpose and scope\nThis fictional specification defines functional, electrical, mechanical, environmental, safety and verification requirements for the Asterion-28 controller used in a laboratory ground-support test rig.",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "section": "1. Purpose and scope",
+                    "document_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3",
+                    "document_name": "data/documents\\02_Asterion28_Equipment_Spec_RevB.docx",
+                    "file_type": "docx",
+                    "source_file": "02_Asterion28_Equipment_Spec_RevB.docx"
+                },
+                "rrf_score": 0.016129032258064516,
+                "semantic_distance": 415.73968505859375,
+                "bm25_score": 0.0
+            }
+        ]
+    },
+    {
+        "question_id": "D06",
+        "question": "What is the maximum equipment mass specified in Asterion-28 Rev B?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c_chunk_000006",
+                "text": "Item | Before (Rev A) | After (Rev B) | Affected requirement\nOperating temperature | -40 °C to +70 °C | -45 °C to +75 °C | SYS-003\nInput voltage | 22–32 VDC | 20–34 VDC | SYS-002\nMaximum mass | 2.40 kg | 2.30 kg | SYS-005\nPower conditioning module | P/N 7741-0032 Rev A | P/N 7741-0048 Rev B | SYS-002",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "content_type": "table",
+                    "document_name": "data/documents\\04_ECN_028_006_Asterion28.docx",
+                    "source_file": "04_ECN_028_006_Asterion28.docx",
+                    "document_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c",
+                    "file_type": "docx",
+                    "section": "3. Change impact"
+                },
+                "rrf_score": 0.030679156908665108,
+                "semantic_distance": 396.15447998046875,
+                "bm25_score": 21.021666907131095
+            },
+            {
+                "chunk_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c_chunk_000007",
+                "text": "4. Required actions\nUpdate AS28-SPEC-001 from Rev A to Rev B.\nRepeat low- and high-temperature qualification tests.\nUpdate the bill of materials and maintenance parts list.\nRetain Rev A as an archived baseline; do not overwrite historical test evidence.",
+                "metadata": {
+                    "section": "4. Required actions",
+                    "document_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c",
+                    "pipeline_version": "section_chunker_v1",
+                    "file_type": "docx",
+                    "document_name": "data/documents\\04_ECN_028_006_Asterion28.docx",
+                    "source_file": "04_ECN_028_006_Asterion28.docx"
+                },
+                "rrf_score": 0.028991596638655463,
+                "semantic_distance": 395.9389953613281,
+                "bm25_score": 12.680137835983432
+            },
+            {
+                "chunk_id": "f97d96bfe50690a186ea854e73a5af321a08a4c6080546b769456d7421414498_chunk_000086",
+                "text": "OPERATING LIMITATIONS\n1,  Maximum weight must not exceed 8 1150 pounds.",
+                "metadata": {
+                    "source_file": "AC_21-4B.pdf",
+                    "document_id": "f97d96bfe50690a186ea854e73a5af321a08a4c6080546b769456d7421414498",
+                    "page_number": 8,
+                    "section": "OPERATING LIMITATIONS",
+                    "document_name": "data/documents\\AC_21-4B.pdf",
+                    "pipeline_version": "section_chunker_v1"
+                },
+                "rrf_score": 0.01639344262295082,
+                "semantic_distance": 392.5130615234375,
+                "bm25_score": 0.0
+            },
+            {
+                "chunk_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a_chunk_000004",
+                "text": "2. Applicable documents\nICD-028 Rev B — Asterion-28 Interface Control Description (synthetic).\nEMC-TP-014 Rev A — Electromagnetic Compatibility Test Plan (synthetic).\nQTP-028 Rev A — Qualification Test Procedure (synthetic).",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\01_Asterion28_Equipment_Spec_RevA.docx",
+                    "source_file": "01_Asterion28_Equipment_Spec_RevA.docx",
+                    "file_type": "docx",
+                    "document_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a",
+                    "section": "2. Applicable documents"
+                },
+                "rrf_score": 0.016129032258064516,
+                "semantic_distance": null,
+                "bm25_score": 20.85626288101175
+            },
+            {
+                "chunk_id": "f97d96bfe50690a186ea854e73a5af321a08a4c6080546b769456d7421414498_chunk_000091",
+                "text": "8.  When operated in the overweight condition, the cruising speed {Ve}\nshall not exceed 185 m.p.h. and the maximum speed (V11e) shall not\nexceed 205 m.p.h.",
+                "metadata": {
+                    "document_name": "data/documents\\AC_21-4B.pdf",
+                    "section": "8.  When operated in the overweight condition, the cruising speed {Ve}",
+                    "source_file": "AC_21-4B.pdf",
+                    "page_number": 8,
+                    "document_id": "f97d96bfe50690a186ea854e73a5af321a08a4c6080546b769456d7421414498",
+                    "pipeline_version": "section_chunker_v1"
+                },
+                "rrf_score": 0.016129032258064516,
+                "semantic_distance": 394.6813049316406,
+                "bm25_score": 0.0
+            }
+        ]
+    },
+    {
+        "question_id": "D07",
+        "question": "What is the ingress protection rating of Asterion-28 Rev B?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c_chunk_000007",
+                "text": "4. Required actions\nUpdate AS28-SPEC-001 from Rev A to Rev B.\nRepeat low- and high-temperature qualification tests.\nUpdate the bill of materials and maintenance parts list.\nRetain Rev A as an archived baseline; do not overwrite historical test evidence.",
+                "metadata": {
+                    "file_type": "docx",
+                    "source_file": "04_ECN_028_006_Asterion28.docx",
+                    "document_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c",
+                    "document_name": "data/documents\\04_ECN_028_006_Asterion28.docx",
+                    "section": "4. Required actions",
+                    "pipeline_version": "section_chunker_v1"
+                },
+                "rrf_score": 0.030776515151515152,
+                "semantic_distance": 377.36566162109375,
+                "bm25_score": 13.443539083071025
+            },
+            {
+                "chunk_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a_chunk_000004",
+                "text": "2. Applicable documents\nICD-028 Rev B — Asterion-28 Interface Control Description (synthetic).\nEMC-TP-014 Rev A — Electromagnetic Compatibility Test Plan (synthetic).\nQTP-028 Rev A — Qualification Test Procedure (synthetic).",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\01_Asterion28_Equipment_Spec_RevA.docx",
+                    "source_file": "01_Asterion28_Equipment_Spec_RevA.docx",
+                    "file_type": "docx",
+                    "document_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a",
+                    "section": "2. Applicable documents"
+                },
+                "rrf_score": 0.01639344262295082,
+                "semantic_distance": null,
+                "bm25_score": 20.85626288101175
+            },
+            {
+                "chunk_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a_chunk_000003",
+                "text": "1. Purpose and scope\nThis fictional specification defines functional, electrical, mechanical, environmental, safety and verification requirements for the Asterion-28 controller used in a laboratory ground-support test rig.",
+                "metadata": {
+                    "file_type": "docx",
+                    "document_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a",
+                    "section": "1. Purpose and scope",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\01_Asterion28_Equipment_Spec_RevA.docx",
+                    "source_file": "01_Asterion28_Equipment_Spec_RevA.docx"
+                },
+                "rrf_score": 0.01639344262295082,
+                "semantic_distance": 376.0850830078125,
+                "bm25_score": 0.0
+            },
+            {
+                "chunk_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3_chunk_000004",
+                "text": "2. Applicable documents\nICD-028 Rev B — Asterion-28 Interface Control Description (synthetic).\nEMC-TP-014 Rev A — Electromagnetic Compatibility Test Plan (synthetic).\nQTP-028 Rev A — Qualification Test Procedure (synthetic).",
+                "metadata": {
+                    "source_file": "02_Asterion28_Equipment_Spec_RevB.docx",
+                    "document_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\02_Asterion28_Equipment_Spec_RevB.docx",
+                    "section": "2. Applicable documents",
+                    "file_type": "docx"
+                },
+                "rrf_score": 0.016129032258064516,
+                "semantic_distance": null,
+                "bm25_score": 20.85626288101175
+            },
+            {
+                "chunk_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3_chunk_000003",
+                "text": "1. Purpose and scope\nThis fictional specification defines functional, electrical, mechanical, environmental, safety and verification requirements for the Asterion-28 controller used in a laboratory ground-support test rig.",
+                "metadata": {
+                    "section": "1. Purpose and scope",
+                    "file_type": "docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\02_Asterion28_Equipment_Spec_RevB.docx",
+                    "source_file": "02_Asterion28_Equipment_Spec_RevB.docx",
+                    "document_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3"
+                },
+                "rrf_score": 0.016129032258064516,
+                "semantic_distance": 376.0850830078125,
+                "bm25_score": 0.0
+            }
+        ]
+    },
+    {
+        "question_id": "L2-01",
+        "question": "For the example overweight Beech D50A in AC 21-4B, by how many pounds does the authorised maximum weight exceed the certificated weight, and what is the total auxiliary fuel allowed?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "f97d96bfe50690a186ea854e73a5af321a08a4c6080546b769456d7421414498_chunk_000086",
+                "text": "OPERATING LIMITATIONS\n1,  Maximum weight must not exceed 8 1150 pounds.",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "page_number": 8,
+                    "source_file": "AC_21-4B.pdf",
+                    "document_id": "f97d96bfe50690a186ea854e73a5af321a08a4c6080546b769456d7421414498",
+                    "document_name": "data/documents\\AC_21-4B.pdf",
+                    "section": "OPERATING LIMITATIONS"
+                },
+                "rrf_score": 0.03252247488101534,
+                "semantic_distance": 344.9012145996094,
+                "bm25_score": 41.62687919179023
+            },
+            {
+                "chunk_id": "f97d96bfe50690a186ea854e73a5af321a08a4c6080546b769456d7421414498_chunk_000054",
+                "text": "AC 21-4B\nPage 3\n7/30/69\nExample of a Special Airworthiness Certificate\nIssued to Permit Operation in Excess of Maximum\nCertificated Takeoff Weight",
+                "metadata": {
+                    "document_id": "f97d96bfe50690a186ea854e73a5af321a08a4c6080546b769456d7421414498",
+                    "section": "AC 21-4B",
+                    "source_file": "AC_21-4B.pdf",
+                    "page_number": 7,
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\AC_21-4B.pdf"
+                },
+                "rrf_score": 0.032266458495966696,
+                "semantic_distance": 345.3385925292969,
+                "bm25_score": 43.90134204372353
+            },
+            {
+                "chunk_id": "f97d96bfe50690a186ea854e73a5af321a08a4c6080546b769456d7421414498_chunk_000087",
+                "text": "2.  Maximum quantity of fuel carried in auxiliary tanks must not exceed\n106 gallons in fwd tank, 164 gallons in center tank, and 45 gallons\nin aft tank.",
+                "metadata": {
+                    "document_id": "f97d96bfe50690a186ea854e73a5af321a08a4c6080546b769456d7421414498",
+                    "pipeline_version": "section_chunker_v1",
+                    "page_number": 8,
+                    "section": "2.  Maximum quantity of fuel carried in auxiliary tanks must not exceed",
+                    "document_name": "data/documents\\AC_21-4B.pdf",
+                    "source_file": "AC_21-4B.pdf"
+                },
+                "rrf_score": 0.030776515151515152,
+                "semantic_distance": 345.5213317871094,
+                "bm25_score": 31.067976734782015
+            },
+            {
+                "chunk_id": "f97d96bfe50690a186ea854e73a5af321a08a4c6080546b769456d7421414498_chunk_000012",
+                "text": "4.  GENERAL.\nFAR 21.197(b) limits the excess weight that may be authorized\nfor overweight operations to additional fuel, fuel carrying facilities,\nand navigational equipment necessary for the flight.\nGuidance and\ninformation specifically applicable to the applicant's proposed flight\nmay be obtained from any Federal Aviation Administration District or\nArea Office.\nThe following paragraphs provide general information which\nshould be helpful to the applicant.\na.  Application for a special flight permit is made on FAA Form 8130-6\n\"Application for Airworthiness Certificate.\"\n(A sample form is in\nAppendix 1). FAR 21.199 establishes the general application\nrequirements.\nInitiated by: FS-180",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "page_number": 1,
+                    "document_name": "data/documents\\AC_21-4B.pdf",
+                    "source_file": "AC_21-4B.pdf",
+                    "section": "4.  GENERAL.",
+                    "document_id": "f97d96bfe50690a186ea854e73a5af321a08a4c6080546b769456d7421414498"
+                },
+                "rrf_score": 0.0304147465437788,
+                "semantic_distance": 345.2645568847656,
+                "bm25_score": 27.4799103636139
+            },
+            {
+                "chunk_id": "f97d96bfe50690a186ea854e73a5af321a08a4c6080546b769456d7421414498_chunk_000091",
+                "text": "8.  When operated in the overweight condition, the cruising speed {Ve}\nshall not exceed 185 m.p.h. and the maximum speed (V11e) shall not\nexceed 205 m.p.h.",
+                "metadata": {
+                    "source_file": "AC_21-4B.pdf",
+                    "document_id": "f97d96bfe50690a186ea854e73a5af321a08a4c6080546b769456d7421414498",
+                    "section": "8.  When operated in the overweight condition, the cruising speed {Ve}",
+                    "document_name": "data/documents\\AC_21-4B.pdf",
+                    "pipeline_version": "section_chunker_v1",
+                    "page_number": 8
+                },
+                "rrf_score": 0.02964426877470356,
+                "semantic_distance": 345.68505859375,
+                "bm25_score": 27.825404035146008
+            }
+        ]
+    },
+    {
+        "question_id": "L2-02",
+        "question": "Under AC 21-29D, what should an organisation do before filing a SUP report when a supplier cannot provide required documentation, and how is such a part treated?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "ffc286a43bf982ed743edbf5d5db64d037c62001798b460957cc14f85ea52447_chunk_000011",
+                "text": "AC 21-29D\n4\n A distributor or supplier’s inability to provide substantiating documentation that the\npart was produced in accordance with an FAA approval or inspected, repaired,\noverhauled, rebuild preserved, or altered, pursuant to 14 CFR, part 43 Maintenance,\nPreventive Maintenance, Rebuilding, and Alteration.\nThe situations presented above are not conclusive and the FAA does not intend to\nimply that such situations will always lead to unapproved parts.  In many cases a\npurchaser can confirm that the parts are approved parts or can be returned to an\nairworthy condition through ordinary due diligence.  Traceability to approved design\nand production approval should be requested by purchasers on their purchase orders\nfor all parts intended for use on TC products.  In order to establish appropriate\ntraceability documentation requirements for a particular category of parts, please refer\nto the “Documentation Matrix” in Appendix 1 of FAA AC 00-56.\nNote: To assist in alleviating issues regarding lack of documentation and to improve\ntraceability, the FAA published AC 00-56.  AC 00-56 describes a system for the\nvoluntary accreditation of civil aircraft parts distributors based on voluntary industry\noversight and provides information that one may use for developing accreditation\nprograms.  Do not discourage purchasers conducting business with participants in this\nprogram from implementing their own procurement and acceptance procedures (outlined\nin this AC).  The Aviation Suppliers Association maintains a listing of participants in the\nvoluntary program at: http://aviationsuppliers.org.\n5.3\nReceiving Inspection.\nYour internal procedures should include a means of identifying unapproved parts and\npreventing their acceptance.  An effective receiving inspection should address the\nfollowing suggested areas:",
+                "metadata": {
+                    "section": "AC 21-29D",
+                    "source_file": "AC_21-29D.pdf",
+                    "page_number": 3,
+                    "document_id": "ffc286a43bf982ed743edbf5d5db64d037c62001798b460957cc14f85ea52447",
+                    "document_name": "data/documents\\AC_21-29D.pdf",
+                    "pipeline_version": "section_chunker_v1"
+                },
+                "rrf_score": 0.032266458495966696,
+                "semantic_distance": 344.21429443359375,
+                "bm25_score": 23.993289090542486
+            },
+            {
+                "chunk_id": "ffc286a43bf982ed743edbf5d5db64d037c62001798b460957cc14f85ea52447_chunk_000015",
+                "text": "AC 21-29D\nNote: Aircraft parts that are for sale but are not represented as being airworthy or eligible\nfor installation on a TC product are not considered a SUP.  It is not contrary to the CFR\nas such, to sell aircraft parts as is or for decorative purposes.  It is essential that the buyer\nrequest and receive the necessary documentation to substantiate the status of the part if it\nis intended to be installed in a TC product.\n6",
+                "metadata": {
+                    "document_id": "ffc286a43bf982ed743edbf5d5db64d037c62001798b460957cc14f85ea52447",
+                    "page_number": 4,
+                    "section": "AC 21-29D",
+                    "source_file": "AC_21-29D.pdf",
+                    "document_name": "data/documents\\AC_21-29D.pdf",
+                    "pipeline_version": "section_chunker_v1"
+                },
+                "rrf_score": 0.03225806451612903,
+                "semantic_distance": 344.4776916503906,
+                "bm25_score": 25.79695757028705
+            },
+            {
+                "chunk_id": "ffc286a43bf982ed743edbf5d5db64d037c62001798b460957cc14f85ea52447_chunk_000090",
+                "text": "(ANSI).\nNote: Standard parts are not required to be produced under FAA approval; therefore it\nis incumbent upon the installer to determine that the part conforms.  The part must be\nidentified as part of the approved type design or found to be acceptable for installation\nunder part 43.  Refer to AC 20-62 for additional guidance.\nB.1.11 Supplier.\nA person at any tier in the supply chain who provides a product, article, or service that\nis used or consumed in the design or manufacture of, or installed on, a product or\narticle.\nB.1.12 Suspected Unapproved Part.\nA part that is suspected of failing to meet any of the criteria pursuant to § 21.8 or\n§ 21.9.  A part that for any reason, a person believes is not approved for use on a TC\nproduct.  Reasons for suspecting a part is unapproved may include:\n Differences in finish, size, or color,\n Improper (or lack of) identification,\n Incomplete or altered paperwork, or\n Any other unusual or abnormal characteristic.\nNote 1: An approved part used in the wrong application must be addressed as a\npotential part 43 violation.  It should not be reported as a SUP.\nNote 2: For purposes of this AC, the term “part” does not include raw materials, (i.e.,\nsheet metal stock, sealants, lubricants, raw forgings, casting, or billet material, etc.).\nB.1.13 Unapproved Part.\nA part that fails to meet any of the criteria pursuant to § 21.8 or § 21.9.  This definition\nalso includes parts that have been intentionally misrepresented, including counterfeit\nparts.  Examples include:\nB.1.13.1 Supplier produced parts for an approved manufacturer directly shipped to end users\nwithout the PAH’s authorization or a separate PMA.\nNote: Some suppliers to a PAH have direct ship authority to the end user without the",
+                "metadata": {
+                    "document_id": "ffc286a43bf982ed743edbf5d5db64d037c62001798b460957cc14f85ea52447",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\AC_21-29D.pdf",
+                    "source_file": "AC_21-29D.pdf",
+                    "page_number": 14,
+                    "section": "(ANSI)."
+                },
+                "rrf_score": 0.031009615384615385,
+                "semantic_distance": 344.94598388671875,
+                "bm25_score": 22.304600516711474
+            },
+            {
+                "chunk_id": "ffc286a43bf982ed743edbf5d5db64d037c62001798b460957cc14f85ea52447_chunk_000086",
+                "text": "B.1.9\nReporter.\nAny person who submits a SUP report.\nB.1.9.1 Anonymous Reporter.\nA SUP reporter who withholds personal information that may reveal his/her identity.\nB.1.9.2 Confidential Reporter.\nA SUP reporter who requests his or her personal information remain confidential.\n(The reporter must check the box on FAA Form 8120-11 to indicate that the\nreporter is requesting confidentiality.)  Information provided for compliance and\nenforcement purposes will receive protection under the Freedom of Information Act\n(FOIA) to the greatest extent allowed.  If the reporter requests confidentiality, any\ndetails relevant to the SUP report that could reveal the reporter’s identity outside of\nthe agency may not be released outside the agency.\nB.1.10 Standard Part.\nA part manufactured in complete compliance with an established industry or U.S.\nGovernment or international specification that includes design, manufacturing, test\nand acceptance criteria, and uniform identification requirements.  It also includes a\ntype of part that the FAA administrator has determined demonstrates conformity,\nbased solely on meeting performance criteria and is in complete compliance with an\nestablished industry or U.S. Government specification, and contains performance\ncriteria, test and acceptance criteria, and uniform identification requirements.  The\nspecification must include all information necessary to produce and conform to the\npart and be published so that any party may manufacture the part.  Examples\ninclude, but are not limited to, National Aerospace Standards (NAS), Army/Navy\n(AN) Aerospace Standards (AS), Military Standard (MS), Society of Automotive\nEngineers (SAE), SAE Sematec, Joint Electron Device Engineering Council, Joint",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "document_id": "ffc286a43bf982ed743edbf5d5db64d037c62001798b460957cc14f85ea52447",
+                    "document_name": "data/documents\\AC_21-29D.pdf",
+                    "source_file": "AC_21-29D.pdf",
+                    "page_number": 13,
+                    "section": "B.1.9"
+                },
+                "rrf_score": 0.02857142857142857,
+                "semantic_distance": 345.59246826171875,
+                "bm25_score": 20.181090281310805
+            },
+            {
+                "chunk_id": "ffc286a43bf982ed743edbf5d5db64d037c62001798b460957cc14f85ea52447_chunk_000095",
+                "text": "B-4\nB.1.13.2 Parts that have passed through a PAH’s quality system which do not conform to the\napproved design/data.\nNote 1: A new part released from a PAH’s quality system that does not conform to the\napplicable design data is considered to be a quality escape/nonconforming article.  Such\na part is ineligible to be installed on a TC aircraft and the recipient of such a part should\ncontact the company that supplied the part for replacement. If a conforming\nreplacement part is not provided, a SUP report may be warranted.\nNote 2: Do not report parts damaged due to shipping or warranty issues as a SUP.\nContact the provider/shipper for replacement.\nB.1.13.3 Parts offered as having been produced under an FAA production approval, where no\nsuch FAA approval was issued.  (See counterfeit parts above).\nB.1.13.4 Parts for which required documentation cannot be provided.\nNote: Reporting parts that are missing documentation is acceptable, but may not be\noptimal. If your purchase order requested conformity documentation you should reject\nthe part for failure to meet the terms of the purchase order.  Return the part to the\nvendor and request proper documentation before accepting the part.\nB.1.13.5 Life limited parts misrepresented as new or having useful time left.  If a part is\ndetermined to be repairable, it should be documented and controlled so that it is not\nreturned to aviation service until it meets all the necessary airworthy requirements.  If\nthe owner determines that a part is not repairable, it should be scrapped in such a\nmanner that it cannot be returned to aviation service.  If a salvaged part is received,\nproper documentation and examination is crucial to determining if it is eligible for\ninstallation on TC products.  (For more information on this topic see FAA AC 21-43,",
+                "metadata": {
+                    "page_number": 15,
+                    "pipeline_version": "section_chunker_v1",
+                    "section": "B-4",
+                    "document_name": "data/documents\\AC_21-29D.pdf",
+                    "document_id": "ffc286a43bf982ed743edbf5d5db64d037c62001798b460957cc14f85ea52447",
+                    "source_file": "AC_21-29D.pdf"
+                },
+                "rrf_score": 0.01639344262295082,
+                "semantic_distance": null,
+                "bm25_score": 35.52221075880103
+            }
+        ]
+    },
+    {
+        "question_id": "L2-03",
+        "question": "Per AC 21-55, which plan sections are needed for initial notification, which are added for a full plan, and how long does the FAA normally take to respond?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "1d8a65dd8f12d49686a8e5170cd437d05a05bc62d6a8f428c31b3d5d1b9a4a7d_chunk_000027",
+                "text": "FINDING.\nFor most projects requiring a full project plan, the PAH will receive written notification\nof the FAA’s finding no later than 60 days from the date the FAA managing office\nreceived the full project plan.  The response time may increase for complex or\nprecedent-setting projects. The FAA managing office will notify the PAH via email or\nletter if additional review time is needed.\n12",
+                "metadata": {
+                    "page_number": 7,
+                    "section": "FINDING.",
+                    "source_file": "AC_21-55.pdf",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\AC_21-55.pdf",
+                    "document_id": "1d8a65dd8f12d49686a8e5170cd437d05a05bc62d6a8f428c31b3d5d1b9a4a7d"
+                },
+                "rrf_score": 0.03225806451612903,
+                "semantic_distance": 336.6737060546875,
+                "bm25_score": 34.19764158727703
+            },
+            {
+                "chunk_id": "1d8a65dd8f12d49686a8e5170cd437d05a05bc62d6a8f428c31b3d5d1b9a4a7d_chunk_000011",
+                "text": "AC 21-55\n3\nplan to determine whether the proposed activity will cause an undue burden or no undue\nburden to the FAA.\n7",
+                "metadata": {
+                    "page_number": 3,
+                    "document_id": "1d8a65dd8f12d49686a8e5170cd437d05a05bc62d6a8f428c31b3d5d1b9a4a7d",
+                    "document_name": "data/documents\\AC_21-55.pdf",
+                    "source_file": "AC_21-55.pdf",
+                    "pipeline_version": "section_chunker_v1",
+                    "section": "AC 21-55"
+                },
+                "rrf_score": 0.03177805800756621,
+                "semantic_distance": 336.64404296875,
+                "bm25_score": 26.841718530887793
+            },
+            {
+                "chunk_id": "1d8a65dd8f12d49686a8e5170cd437d05a05bc62d6a8f428c31b3d5d1b9a4a7d_chunk_000012",
+                "text": "INITIAL NOTIFICATION.\nThe PAH should notify its FAA managing office of the PAH’s intention to use a\nmanufacturing facility located outside of the United States by completing section 1\n(Project Information) and section 2 (Risk Determination) of the project plan.  This\ninitial notification may facilitate a discussion between the PAH and its managing office\nregarding the PAH’s intent and the level of detail required in the project plan.  After\nreviewing the information contained in sections 1 and 2 of the project plan, the\nmanaging office will notify the PAH whether a full project plan will be required.  Using\nmanufacturing facilities located outside of the United States before FAA approval could\nresult in compliance and enforcement action.\n7.1\nProject Plan Section 1, Project Information.\nIn its initial notification to the FAA, the PAH should complete the following\ninformation in section 1 of the project plan:\n7.1.1\nName of the proposed manufacturing facility.\n7.1.2\nAddress of the proposed manufacturing facility, including country.\n7.1.3\nProject number or production certificate (PC) number.\n7.1.4\nNames and model numbers of the products or articles to be produced.\n7.1.5\nA project description including the basic project information and the following details,\nif applicable:\n7.1.5.1\nDescription of where the products or articles to be produced would be\nassembled or installed into the next higher assembly.\n7.1.5.2\nThe proposed starting date for using the manufacturing facility and\nwhether it would be for short- or long-term use.\n7.1.6\nWhether the country in which the manufacturing facility is located has a bilateral\nagreement with the United States.  This information is available at the following link:\nhttp://www.faa.gov/aircraft/air_cert/international/bilateral_agreements/.\n7.1.7",
+                "metadata": {
+                    "document_id": "1d8a65dd8f12d49686a8e5170cd437d05a05bc62d6a8f428c31b3d5d1b9a4a7d",
+                    "page_number": 3,
+                    "document_name": "data/documents\\AC_21-55.pdf",
+                    "source_file": "AC_21-55.pdf",
+                    "section": "INITIAL NOTIFICATION.",
+                    "pipeline_version": "section_chunker_v1"
+                },
+                "rrf_score": 0.03125763125763126,
+                "semantic_distance": 339.1497497558594,
+                "bm25_score": 28.71281000613933
+            },
+            {
+                "chunk_id": "1d8a65dd8f12d49686a8e5170cd437d05a05bc62d6a8f428c31b3d5d1b9a4a7d_chunk_000025",
+                "text": "FAA REVIEW.\nUpon receipt of the PAH’s project plan, the FAA will determine whether the plan\nsufficiently demonstrates that the proposed activity will cause no undue burden to the\nFAA.  The FAA will notify the PAH in writing if it determines that the project plan is\nincomplete or fails to sufficiently identify all factors that could mitigate undue burden.\nIn such instances, the PAH should revise the project plan to address the deficiencies\ndescribed in the notification and resubmit the plan to its FAA managing office for\nfurther review.\n10",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "page_number": 7,
+                    "section": "FAA REVIEW.",
+                    "document_id": "1d8a65dd8f12d49686a8e5170cd437d05a05bc62d6a8f428c31b3d5d1b9a4a7d",
+                    "source_file": "AC_21-55.pdf",
+                    "document_name": "data/documents\\AC_21-55.pdf"
+                },
+                "rrf_score": 0.031024531024531024,
+                "semantic_distance": 338.1913757324219,
+                "bm25_score": 26.49535344485698
+            },
+            {
+                "chunk_id": "1d8a65dd8f12d49686a8e5170cd437d05a05bc62d6a8f428c31b3d5d1b9a4a7d_chunk_000037",
+                "text": "A-1\nAppendix A. PAH Project Initiation Plan\nPAH Project Initiation Plan\nPAH Name:\nProject Number/PC Number:\nPAH U.S. Address:\nPhone Number:\nProject Contact Person:\nDate:\nInitial FAA Notification.\nComplete sections 1 and 2, then forward the information to the appropriate FAA managing office as initial\nnotification of the proposed use of a manufacturing facility outside of the United States.  After reviewing\nthis information, the FAA managing office will notify the PAH whether a full project plan will be required.\nIn most cases, the PAH will be required to complete a full project plan if the proposed manufacturing\nfacility would be providing a product or article described on the CPL, or the PAH has identified the\nproducts or articles to be produced as high-risk.  This also applies to products, articles, or processes for\nwhich the PAH has identified critical characteristics that must be closely controlled to ensure the required\nlevel of integrity.  The FAA managing office will review and validate the information provided in the project\nplan to determine whether the proposed activity will cause no undue burden.\nSection 1—Project Information",
+                "metadata": {
+                    "document_name": "data/documents\\AC_21-55.pdf",
+                    "section": "A-1",
+                    "pipeline_version": "section_chunker_v1",
+                    "page_number": 10,
+                    "document_id": "1d8a65dd8f12d49686a8e5170cd437d05a05bc62d6a8f428c31b3d5d1b9a4a7d",
+                    "source_file": "AC_21-55.pdf"
+                },
+                "rrf_score": 0.01639344262295082,
+                "semantic_distance": null,
+                "bm25_score": 34.44675041961324
+            }
+        ]
+    },
+    {
+        "question_id": "L2-04",
+        "question": "In the Asterion-28 maintenance procedure, how many cover screws are removed, what torque and pattern apply, and is the listed torque driver suitable?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "1a40a45f71501d58a11f21329530656c9c5deb377b4f8ddf16c43737c32f09c2_chunk_000001",
+                "text": "SYNTHETIC ENGINEERING TRAINING DOCUMENT\nAsterion-28 Maintenance Manual Extract",
+                "metadata": {
+                    "section": "SYNTHETIC ENGINEERING TRAINING DOCUMENT",
+                    "document_id": "1a40a45f71501d58a11f21329530656c9c5deb377b4f8ddf16c43737c32f09c2",
+                    "document_name": "data/documents\\05_Asterion28_Maintenance_Manual_Extract.docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "file_type": "docx",
+                    "source_file": "05_Asterion28_Maintenance_Manual_Extract.docx"
+                },
+                "rrf_score": 0.032018442622950824,
+                "semantic_distance": 349.0826721191406,
+                "bm25_score": 16.807195838161306
+            },
+            {
+                "chunk_id": "1a40a45f71501d58a11f21329530656c9c5deb377b4f8ddf16c43737c32f09c2_chunk_000014",
+                "text": "3.8 Torque the six cover screws to 1.2 ± 0.1 N·m in a cross pattern.",
+                "metadata": {
+                    "document_id": "1a40a45f71501d58a11f21329530656c9c5deb377b4f8ddf16c43737c32f09c2",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\05_Asterion28_Maintenance_Manual_Extract.docx",
+                    "file_type": "docx",
+                    "source_file": "05_Asterion28_Maintenance_Manual_Extract.docx",
+                    "section": "3.8 Torque the six cover screws to 1.2 ± 0.1 N·m in a cross pattern."
+                },
+                "rrf_score": 0.01639344262295082,
+                "semantic_distance": null,
+                "bm25_score": 56.25196966703294
+            },
+            {
+                "chunk_id": "1a40a45f71501d58a11f21329530656c9c5deb377b4f8ddf16c43737c32f09c2_chunk_000010",
+                "text": "3.4 Remove the six cover screws using a calibrated driver.",
+                "metadata": {
+                    "document_id": "1a40a45f71501d58a11f21329530656c9c5deb377b4f8ddf16c43737c32f09c2",
+                    "source_file": "05_Asterion28_Maintenance_Manual_Extract.docx",
+                    "file_type": "docx",
+                    "document_name": "data/documents\\05_Asterion28_Maintenance_Manual_Extract.docx",
+                    "section": "3.4 Remove the six cover screws using a calibrated driver.",
+                    "pipeline_version": "section_chunker_v1"
+                },
+                "rrf_score": 0.016129032258064516,
+                "semantic_distance": null,
+                "bm25_score": 33.533096633032244
+            },
+            {
+                "chunk_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c_chunk_000001",
+                "text": "SYNTHETIC ENGINEERING TRAINING DOCUMENT\nEngineering Change Notice — Asterion-28 Controller",
+                "metadata": {
+                    "file_type": "docx",
+                    "document_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c",
+                    "section": "SYNTHETIC ENGINEERING TRAINING DOCUMENT",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\04_ECN_028_006_Asterion28.docx",
+                    "source_file": "04_ECN_028_006_Asterion28.docx"
+                },
+                "rrf_score": 0.016129032258064516,
+                "semantic_distance": 351.2242431640625,
+                "bm25_score": 0.0
+            },
+            {
+                "chunk_id": "1a40a45f71501d58a11f21329530656c9c5deb377b4f8ddf16c43737c32f09c2_chunk_000005",
+                "text": "Item | Part number / specification | Quantity\nInput filter module | P/N 7741-0048 Rev B | 1\nConnector seal kit | P/N 7741-0032-K1 | 1\nTorque driver | 0.6–2.0 N·m calibrated | 1\nESD wrist strap | IEC 61340-compatible | 1",
+                "metadata": {
+                    "document_name": "data/documents\\05_Asterion28_Maintenance_Manual_Extract.docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_id": "1a40a45f71501d58a11f21329530656c9c5deb377b4f8ddf16c43737c32f09c2",
+                    "content_type": "table",
+                    "file_type": "docx",
+                    "source_file": "05_Asterion28_Maintenance_Manual_Extract.docx",
+                    "section": "2. Required tools and parts"
+                },
+                "rrf_score": 0.015873015873015872,
+                "semantic_distance": null,
+                "bm25_score": 25.474595993016102
+            }
+        ]
+    },
+    {
+        "question_id": "L2-05",
+        "question": "The unit rebooted at 19.8 VDC in TV-03. Was that a failure against SYS-002, and what was the minimum voltage under Rev A?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "122b1f4571ed4982d700e2fcae3077c08e83178c097f72d343232a5fe66cdfc0_chunk_000006",
+                "text": "3. Deviations and observations\nNo safety-critical deviations were recorded. During TV-03, the unit rebooted once at 19.8 VDC, which is below the Rev B minimum operating voltage of 20 VDC. The observation is not a failure against SYS-002.",
+                "metadata": {
+                    "document_id": "122b1f4571ed4982d700e2fcae3077c08e83178c097f72d343232a5fe66cdfc0",
+                    "pipeline_version": "section_chunker_v1",
+                    "file_type": "docx",
+                    "source_file": "03_Asterion28_Qualification_Test_Report.docx",
+                    "section": "3. Deviations and observations",
+                    "document_name": "data/documents\\03_Asterion28_Qualification_Test_Report.docx"
+                },
+                "rrf_score": 0.03278688524590164,
+                "semantic_distance": 297.5662841796875,
+                "bm25_score": 81.48036301434864
+            },
+            {
+                "chunk_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c_chunk_000006",
+                "text": "Item | Before (Rev A) | After (Rev B) | Affected requirement\nOperating temperature | -40 °C to +70 °C | -45 °C to +75 °C | SYS-003\nInput voltage | 22–32 VDC | 20–34 VDC | SYS-002\nMaximum mass | 2.40 kg | 2.30 kg | SYS-005\nPower conditioning module | P/N 7741-0032 Rev A | P/N 7741-0048 Rev B | SYS-002",
+                "metadata": {
+                    "file_type": "docx",
+                    "source_file": "04_ECN_028_006_Asterion28.docx",
+                    "content_type": "table",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c",
+                    "section": "3. Change impact",
+                    "document_name": "data/documents\\04_ECN_028_006_Asterion28.docx"
+                },
+                "rrf_score": 0.03225806451612903,
+                "semantic_distance": 303.4693908691406,
+                "bm25_score": 35.352681802023376
+            },
+            {
+                "chunk_id": "122b1f4571ed4982d700e2fcae3077c08e83178c097f72d343232a5fe66cdfc0_chunk_000005",
+                "text": "Test ID | Condition | Requirement references | Result\nTV-01 | Low-temperature operation at -45 °C for 4 h | SYS-003 | PASS\nTV-02 | High-temperature operation at +75 °C for 4 h | SYS-003 | PASS\nTV-03 | Input sweep from 20 VDC to 34 VDC | SYS-002 | PASS\nTV-04 | Random vibration, 5 g RMS, 10–500 Hz, 30 min/axis | SYS-016 | PASS\nTV-05 | Shock, 20 g, 11 ms half-sine | SYS-017 | PASS\nTV-06 | Power-on self-test timing | SYS-013 | PASS — 6.4 s\nTV-07 | Mass measurement | SYS-005 | PASS — 2.27 kg\nTV-08 | Event log retention | SYS-011 | PASS — 500 records retained",
+                "metadata": {
+                    "source_file": "03_Asterion28_Qualification_Test_Report.docx",
+                    "document_id": "122b1f4571ed4982d700e2fcae3077c08e83178c097f72d343232a5fe66cdfc0",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\03_Asterion28_Qualification_Test_Report.docx",
+                    "section": "2. Test conditions",
+                    "file_type": "docx",
+                    "content_type": "table"
+                },
+                "rrf_score": 0.030798389007344232,
+                "semantic_distance": 304.77203369140625,
+                "bm25_score": 20.652174046784552
+            },
+            {
+                "chunk_id": "f7ee25421615dab5d0837ae1761883394a25bce5fe23e8e5d9ae11ea8b01b304_chunk_000010",
+                "text": "3.4 Verify output voltage is 24 VDC ± 1.0 VDC under a 5 A load.",
+                "metadata": {
+                    "source_file": "10_Legacy_APU_Manual_Extract_OCR_Test.docx",
+                    "section": "3.4 Verify output voltage is 24 VDC ± 1.0 VDC under a 5 A load.",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\10_Legacy_APU_Manual_Extract_OCR_Test.docx",
+                    "document_id": "f7ee25421615dab5d0837ae1761883394a25bce5fe23e8e5d9ae11ea8b01b304",
+                    "file_type": "docx"
+                },
+                "rrf_score": 0.015873015873015872,
+                "semantic_distance": null,
+                "bm25_score": 26.418290557744328
+            },
+            {
+                "chunk_id": "ffc286a43bf982ed743edbf5d5db64d037c62001798b460957cc14f85ea52447_chunk_000040",
+                "text": "9.   Record a brief narrative stating why you believe the part is not approved.  Include a description of the part (improper\nconfiguration, suspect marking, different material, etc.), where it was obtained, and what type of documentation was supplied with it.",
+                "metadata": {
+                    "document_id": "ffc286a43bf982ed743edbf5d5db64d037c62001798b460957cc14f85ea52447",
+                    "source_file": "AC_21-29D.pdf",
+                    "section": "9.   Record a brief narrative stating why you believe the part is not approved.  Include a description of the part (improper",
+                    "document_name": "data/documents\\AC_21-29D.pdf",
+                    "page_number": 8,
+                    "pipeline_version": "section_chunker_v1"
+                },
+                "rrf_score": 0.015625,
+                "semantic_distance": null,
+                "bm25_score": 23.133962730572247
+            }
+        ]
+    },
+    {
+        "question_id": "L3-01",
+        "question": "Which requirements changed between AS28-SPEC-001 Rev A and Rev B?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c_chunk_000007",
+                "text": "4. Required actions\nUpdate AS28-SPEC-001 from Rev A to Rev B.\nRepeat low- and high-temperature qualification tests.\nUpdate the bill of materials and maintenance parts list.\nRetain Rev A as an archived baseline; do not overwrite historical test evidence.",
+                "metadata": {
+                    "section": "4. Required actions",
+                    "file_type": "docx",
+                    "document_name": "data/documents\\04_ECN_028_006_Asterion28.docx",
+                    "document_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c",
+                    "source_file": "04_ECN_028_006_Asterion28.docx",
+                    "pipeline_version": "section_chunker_v1"
+                },
+                "rrf_score": 0.03252247488101534,
+                "semantic_distance": 410.819580078125,
+                "bm25_score": 31.976839769857655
+            },
+            {
+                "chunk_id": "98e38de6e5d98df61ce30cbacfe6c11397cc6043e6b4532780dea9fcbbcb3011_chunk_000003",
+                "text": "1. Inspection record\nInspection date: 2026-10-14. Unit serial number: AS28-UNIT-007. Applicable baseline: AS28-SPEC-001 Rev B.",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "file_type": "docx",
+                    "source_file": "09_Asterion28_Inspection_Acceptance_Report.docx",
+                    "document_name": "data/documents\\09_Asterion28_Inspection_Acceptance_Report.docx",
+                    "section": "1. Inspection record",
+                    "document_id": "98e38de6e5d98df61ce30cbacfe6c11397cc6043e6b4532780dea9fcbbcb3011"
+                },
+                "rrf_score": 0.03125763125763126,
+                "semantic_distance": 414.7158203125,
+                "bm25_score": 29.138239594335626
+            },
+            {
+                "chunk_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c_chunk_000006",
+                "text": "Item | Before (Rev A) | After (Rev B) | Affected requirement\nOperating temperature | -40 °C to +70 °C | -45 °C to +75 °C | SYS-003\nInput voltage | 22–32 VDC | 20–34 VDC | SYS-002\nMaximum mass | 2.40 kg | 2.30 kg | SYS-005\nPower conditioning module | P/N 7741-0032 Rev A | P/N 7741-0048 Rev B | SYS-002",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "section": "3. Change impact",
+                    "source_file": "04_ECN_028_006_Asterion28.docx",
+                    "file_type": "docx",
+                    "content_type": "table",
+                    "document_name": "data/documents\\04_ECN_028_006_Asterion28.docx",
+                    "document_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c"
+                },
+                "rrf_score": 0.029857397504456328,
+                "semantic_distance": 415.4813232421875,
+                "bm25_score": 24.469932804269828
+            },
+            {
+                "chunk_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c_chunk_000008",
+                "text": "5. Approval and status\nDisposition: Approved for synthetic training scenario. Effective date: 2026-10-15. This ECN is linked to AS28-SPEC-001 Rev B and AS28-TR-022 Rev A.",
+                "metadata": {
+                    "section": "5. Approval and status",
+                    "file_type": "docx",
+                    "document_name": "data/documents\\04_ECN_028_006_Asterion28.docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "source_file": "04_ECN_028_006_Asterion28.docx",
+                    "document_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c"
+                },
+                "rrf_score": 0.01639344262295082,
+                "semantic_distance": null,
+                "bm25_score": 32.78157440499935
+            },
+            {
+                "chunk_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3_chunk_000011",
+                "text": "5. Acceptance\nA unit is acceptable when all safety-critical requirements pass, all other requirements pass or have an approved deviation, and the verification record is signed by Quality Engineering.\nRevision note: Revision B supersedes Rev A. Changes: operating range is now -45 °C to +75 °C; maximum mass is now 2.30 kg; input range is now 20–34 VDC. These changes are fictional and are intended for revision-aware retrieval exercises.",
+                "metadata": {
+                    "document_name": "data/documents\\02_Asterion28_Equipment_Spec_RevB.docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3",
+                    "section": "5. Acceptance",
+                    "file_type": "docx",
+                    "source_file": "02_Asterion28_Equipment_Spec_RevB.docx"
+                },
+                "rrf_score": 0.016129032258064516,
+                "semantic_distance": 414.28997802734375,
+                "bm25_score": 0.0
+            }
+        ]
+    },
+    {
+        "question_id": "L3-02",
+        "question": "Did the storage temperature, ingress protection or power-on self-test (POST) limit change between Rev A and Rev B?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a_chunk_000007",
+                "text": "Parameter | Requirement / limit | Verification\nNominal input voltage | 28 VDC | Inspection / test\nOperating input range | 22 VDC to 32 VDC | Test\nOperating ambient temperature | -40 °C to +70 °C | Environmental test\nStorage temperature | -50 °C to +85 °C | Environmental test\nMaximum mass | 2.40 kg | Inspection\nIngress protection | IP54 equivalent | Inspection / test\nPower-on self-test | ≤ 8 seconds | Demonstration",
+                "metadata": {
+                    "content_type": "table",
+                    "document_name": "data/documents\\01_Asterion28_Equipment_Spec_RevA.docx",
+                    "source_file": "01_Asterion28_Equipment_Spec_RevA.docx",
+                    "document_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a",
+                    "file_type": "docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "section": "3.1 Electrical and environmental limits"
+                },
+                "rrf_score": 0.032266458495966696,
+                "semantic_distance": 348.99261474609375,
+                "bm25_score": 38.840391450738885
+            },
+            {
+                "chunk_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c_chunk_000006",
+                "text": "Item | Before (Rev A) | After (Rev B) | Affected requirement\nOperating temperature | -40 °C to +70 °C | -45 °C to +75 °C | SYS-003\nInput voltage | 22–32 VDC | 20–34 VDC | SYS-002\nMaximum mass | 2.40 kg | 2.30 kg | SYS-005\nPower conditioning module | P/N 7741-0032 Rev A | P/N 7741-0048 Rev B | SYS-002",
+                "metadata": {
+                    "content_type": "table",
+                    "pipeline_version": "section_chunker_v1",
+                    "section": "3. Change impact",
+                    "source_file": "04_ECN_028_006_Asterion28.docx",
+                    "document_name": "data/documents\\04_ECN_028_006_Asterion28.docx",
+                    "document_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c",
+                    "file_type": "docx"
+                },
+                "rrf_score": 0.032266458495966696,
+                "semantic_distance": 348.8208923339844,
+                "bm25_score": 29.174070155747742
+            },
+            {
+                "chunk_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3_chunk_000007",
+                "text": "Parameter | Requirement / limit | Verification\nNominal input voltage | 28 VDC | Inspection / test\nOperating input range | 20 VDC to 34 VDC | Test\nOperating ambient temperature | -45 °C to +75 °C | Environmental test\nStorage temperature | -50 °C to +85 °C | Environmental test\nMaximum mass | 2.30 kg | Inspection\nIngress protection | IP54 equivalent | Inspection / test\nPower-on self-test | ≤ 8 seconds | Demonstration",
+                "metadata": {
+                    "source_file": "02_Asterion28_Equipment_Spec_RevB.docx",
+                    "content_type": "table",
+                    "file_type": "docx",
+                    "document_name": "data/documents\\02_Asterion28_Equipment_Spec_RevB.docx",
+                    "document_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3",
+                    "pipeline_version": "section_chunker_v1",
+                    "section": "3.1 Electrical and environmental limits"
+                },
+                "rrf_score": 0.03225806451612903,
+                "semantic_distance": 348.98236083984375,
+                "bm25_score": 38.840391450738885
+            },
+            {
+                "chunk_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c_chunk_000007",
+                "text": "4. Required actions\nUpdate AS28-SPEC-001 from Rev A to Rev B.\nRepeat low- and high-temperature qualification tests.\nUpdate the bill of materials and maintenance parts list.\nRetain Rev A as an archived baseline; do not overwrite historical test evidence.",
+                "metadata": {
+                    "file_type": "docx",
+                    "document_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c",
+                    "pipeline_version": "section_chunker_v1",
+                    "section": "4. Required actions",
+                    "document_name": "data/documents\\04_ECN_028_006_Asterion28.docx",
+                    "source_file": "04_ECN_028_006_Asterion28.docx"
+                },
+                "rrf_score": 0.030536130536130537,
+                "semantic_distance": 349.239990234375,
+                "bm25_score": 25.113617707675687
+            },
+            {
+                "chunk_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a_chunk_000004",
+                "text": "2. Applicable documents\nICD-028 Rev B — Asterion-28 Interface Control Description (synthetic).\nEMC-TP-014 Rev A — Electromagnetic Compatibility Test Plan (synthetic).\nQTP-028 Rev A — Qualification Test Procedure (synthetic).",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\01_Asterion28_Equipment_Spec_RevA.docx",
+                    "source_file": "01_Asterion28_Equipment_Spec_RevA.docx",
+                    "file_type": "docx",
+                    "document_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a",
+                    "section": "2. Applicable documents"
+                },
+                "rrf_score": 0.015625,
+                "semantic_distance": null,
+                "bm25_score": 25.534957376280087
+            }
+        ]
+    },
+    {
+        "question_id": "L3-03",
+        "question": "Both spec revisions show the issue date 2026-10-15. Which is the current baseline, and what establishes that?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a_chunk_000002",
+                "text": "Document ID | AS28-SPEC-001\nRevision | A\nIssue date | 2026-10-15\nData status | Fictional training data; not an approved engineering specification",
+                "metadata": {
+                    "section": "SYNTHETIC ENGINEERING TRAINING DOCUMENT",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\01_Asterion28_Equipment_Spec_RevA.docx",
+                    "file_type": "docx",
+                    "document_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a",
+                    "source_file": "01_Asterion28_Equipment_Spec_RevA.docx",
+                    "content_type": "table"
+                },
+                "rrf_score": 0.03278688524590164,
+                "semantic_distance": 389.17333984375,
+                "bm25_score": 22.143332233726433
+            },
+            {
+                "chunk_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3_chunk_000002",
+                "text": "Document ID | AS28-SPEC-001\nRevision | B\nIssue date | 2026-10-15\nData status | Fictional training data; not an approved engineering specification",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "content_type": "table",
+                    "document_name": "data/documents\\02_Asterion28_Equipment_Spec_RevB.docx",
+                    "section": "SYNTHETIC ENGINEERING TRAINING DOCUMENT",
+                    "source_file": "02_Asterion28_Equipment_Spec_RevB.docx",
+                    "document_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3",
+                    "file_type": "docx"
+                },
+                "rrf_score": 0.03200204813108039,
+                "semantic_distance": 390.0941162109375,
+                "bm25_score": 22.143332233726433
+            },
+            {
+                "chunk_id": "122b1f4571ed4982d700e2fcae3077c08e83178c097f72d343232a5fe66cdfc0_chunk_000002",
+                "text": "Document ID | AS28-TR-022\nRevision | A\nIssue date | 2026-10-15\nData status | Fictional training data; not an approved engineering specification",
+                "metadata": {
+                    "file_type": "docx",
+                    "source_file": "03_Asterion28_Qualification_Test_Report.docx",
+                    "document_id": "122b1f4571ed4982d700e2fcae3077c08e83178c097f72d343232a5fe66cdfc0",
+                    "document_name": "data/documents\\03_Asterion28_Qualification_Test_Report.docx",
+                    "content_type": "table",
+                    "section": "SYNTHETIC ENGINEERING TRAINING DOCUMENT",
+                    "pipeline_version": "section_chunker_v1"
+                },
+                "rrf_score": 0.03200204813108039,
+                "semantic_distance": 389.845458984375,
+                "bm25_score": 22.143332233726433
+            },
+            {
+                "chunk_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c_chunk_000002",
+                "text": "Document ID | ECN-028-006\nRevision | A\nIssue date | 2026-10-15\nData status | Fictional training data; not an approved engineering specification",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "source_file": "04_ECN_028_006_Asterion28.docx",
+                    "file_type": "docx",
+                    "content_type": "table",
+                    "document_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c",
+                    "section": "SYNTHETIC ENGINEERING TRAINING DOCUMENT",
+                    "document_name": "data/documents\\04_ECN_028_006_Asterion28.docx"
+                },
+                "rrf_score": 0.03125,
+                "semantic_distance": 390.1170959472656,
+                "bm25_score": 22.143332233726433
+            },
+            {
+                "chunk_id": "b14b050375fe4164e4779350377fab2114b943e5443af686b79bf413a2131812_chunk_000002",
+                "text": "Document ID | EMC-TP-014\nRevision | A\nIssue date | 2026-10-15\nData status | Fictional training data; not an approved engineering specification",
+                "metadata": {
+                    "source_file": "06_Asterion28_EMC_Test_Plan.docx",
+                    "document_id": "b14b050375fe4164e4779350377fab2114b943e5443af686b79bf413a2131812",
+                    "document_name": "data/documents\\06_Asterion28_EMC_Test_Plan.docx",
+                    "file_type": "docx",
+                    "content_type": "table",
+                    "pipeline_version": "section_chunker_v1",
+                    "section": "SYNTHETIC ENGINEERING TRAINING DOCUMENT"
+                },
+                "rrf_score": 0.030303030303030304,
+                "semantic_distance": 390.1952819824219,
+                "bm25_score": 22.143332233726433
+            }
+        ]
+    },
+    {
+        "question_id": "L3-04",
+        "question": "How does the autopilot disengagement alert guidance in AC 25.1329-1C Change 2 differ from Change 1?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "cbb6e3888d2529e8e728fc28119698fa03151838224c315a7878595a7ed65abf_chunk_000315",
+                "text": "AC 25.1329-1C\nAutopilot authority limit. Operations in non-normal conditions may result in\nautomatic or pilot-initiated autopilot disengagement close to the limit of autopilot authority.\nAutopilot disengagement in non-normal conditions should meet the safety criteria for autopilot\ndisengagement found in Chapter 3, paragraph 27.b and the criteria for flight guidance alerting in\nChapter 4, paragraph 45.d of this AC.",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "page_number": 57,
+                    "source_file": "AC_25_1329-1C_CHG_1_.pdf",
+                    "document_name": "data/documents\\AC_25_1329-1C_CHG_1_.pdf",
+                    "document_id": "cbb6e3888d2529e8e728fc28119698fa03151838224c315a7878595a7ed65abf",
+                    "section": "AC 25.1329-1C"
+                },
+                "rrf_score": 0.032266458495966696,
+                "semantic_distance": 343.7686462402344,
+                "bm25_score": 24.328367823237844
+            },
+            {
+                "chunk_id": "d1122e89d61663cc44456dd1ebff460127469027d8d667b0fd695bc8436357e0_chunk_000273",
+                "text": "AC 25.1329-1C\n(2) Autopilot authority limit. Operations in non-normal conditions may result in\nautomatic or pilot-initiated autopilot disengagement close to the limit of autopilot authority.\nAutopilot disengagement in non-normal conditions should meet the safety criteria for autopilot\ndisengagement found in Chapter 3, paragraph 27.b, and the criteria for flight guidance alerting in\nChapter 4, paragraph 45.d of this AC.\n40",
+                "metadata": {
+                    "document_name": "data/documents\\AC_25.1329-1C_CHG2.pdf",
+                    "source_file": "AC_25.1329-1C_CHG2.pdf",
+                    "page_number": 60,
+                    "document_id": "d1122e89d61663cc44456dd1ebff460127469027d8d667b0fd695bc8436357e0",
+                    "pipeline_version": "section_chunker_v1",
+                    "section": "AC 25.1329-1C"
+                },
+                "rrf_score": 0.031754032258064516,
+                "semantic_distance": 344.141845703125,
+                "bm25_score": 25.979047474945297
+            },
+            {
+                "chunk_id": "d1122e89d61663cc44456dd1ebff460127469027d8d667b0fd695bc8436357e0_chunk_000000",
+                "text": "U.S. Department\nof Transportation\nFederal Aviation\nAdministration\nAdvisory\nCircular\nSubject: Approval of Flight Guidance Systems\nDate:\nAC No: 25.1329-1C\nInitiated By: AIR-626\nChange: 2\n1.\nPURPOSE. This advisory circular (AC) describes an acceptable means for showing\ncompliance with certain requirements of title 14, Code of Federal Regulations (CFR) § 25.1329,\nFlight guidance system. While part 25 contains the airworthiness standards applicable to\ntransport category airplanes, the guidance in this AC pertains to the functions of autopilots, flight\ndirectors (FDs), and automatic thrust control as well as any interactions with stability\naugmentation and trim functions.\n2.\nPRINCIPAL CHANGES. Change 2 provides clarification on the autopilot disengagement\naural alert. Change 2 also provides clarification about potential hazards for systems without\nautomatic disengagement to address the automatic trim response to an override of the autopilot.\nChange 2 also provides clarification about potential hazards caused by incompatible mode\nengagement. Change 2 updates references to related ACs and industry documents.",
+                "metadata": {
+                    "section": "General",
+                    "source_file": "AC_25.1329-1C_CHG2.pdf",
+                    "page_number": 1,
+                    "pipeline_version": "section_chunker_v1",
+                    "document_id": "d1122e89d61663cc44456dd1ebff460127469027d8d667b0fd695bc8436357e0",
+                    "document_name": "data/documents\\AC_25.1329-1C_CHG2.pdf"
+                },
+                "rrf_score": 0.01639344262295082,
+                "semantic_distance": null,
+                "bm25_score": 31.299816310363177
+            },
+            {
+                "chunk_id": "d1122e89d61663cc44456dd1ebff460127469027d8d667b0fd695bc8436357e0_chunk_000237",
+                "text": "AC 25.1329-1C\n(4) Automatic disengagement. It is preferable that the autopilot remains engaged\nduring out-of-trim conditions. However, if there is an automatic disengagement feature due to\nexcessive out-of-trim, an alert should be generated and should precede any automatic\ndisengagement with sufficient margin to permit timely flightcrew recognition and manual\ndisengagement. See also Chapter 3, paragraph 30, Override of the FGS, of this AC for related\nmaterial.\nNote 1: This paragraph is not intended to require alerting for all instances of\nautomatic autopilot disengagement. It is intended only for conditions that would, if\nnot addressed, lead to disengagement that could result in a significant transient (or\ngreater) for which the pilot may be unprepared. The intent is to provide crew\nawareness that would allow the flightcrew to be prepared with hands on controls\nand take appropriate corrective action before the condition results in a potentially\nhazardous airplane configuration or state.\nNote 2: This paragraph describes alerting requirements for conditions resulting in\nunintended out-of-trim operation. There are FGS functions that can intentionally\nproduce out-of-trim conditions. Examples would be parallel rudder operation in\nalign or engine failure compensation modes, pitch trim operation during the\napproach/landing to provide trim up/flare spring bias, and pitch trim operation for\ncertain types of speed/Mach trim systems. It is not the intent of this paragraph to\nrequire alerts for functions producing intentional out-of-trim conditions. Other\nsystem indications (for example, mode and status annunciations) should be\nprovided to make the crew aware of the operation of these functions, where\nappropriate.",
+                "metadata": {
+                    "document_name": "data/documents\\AC_25.1329-1C_CHG2.pdf",
+                    "pipeline_version": "section_chunker_v1",
+                    "section": "AC 25.1329-1C",
+                    "source_file": "AC_25.1329-1C_CHG2.pdf",
+                    "document_id": "d1122e89d61663cc44456dd1ebff460127469027d8d667b0fd695bc8436357e0",
+                    "page_number": 49
+                },
+                "rrf_score": 0.016129032258064516,
+                "semantic_distance": 343.8396301269531,
+                "bm25_score": 0.0
+            },
+            {
+                "chunk_id": "cbb6e3888d2529e8e728fc28119698fa03151838224c315a7878595a7ed65abf_chunk_000279",
+                "text": "AC 25.1329-1C\n29\n(4) Automatic disengagement. It is preferable that the autopilot remains\nengaged during out-of-trim conditions. However, if there is an automatic disengagement feature\ndue to excessive out-of-trim, an alert should be generated and should precede any automatic\ndisengagement with sufficient margin to permit timely flightcrew recognition and manual\ndisengagement. See also Chapter 3, paragraph 30, Override of the FGS, of this AC for related\nmaterial.\nNote 1: This paragraph is not intended to require alerting for all instances of automatic\nautopilot disengagement. It is intended only for conditions that would, if not addressed,\nlead to disengagement that could result in a significant transient (or greater) for which the\npilot may be unprepared. The intent is to provide crew awareness that would allow the\nflightcrew to be prepared with hands on controls and take appropriate corrective action\nbefore the condition results in a potentially hazardous airplane configuration or state.\nNote 2: This paragraph describes alerting requirements for conditions resulting in\nunintended out-of-trim operation. There are FGS functions that can intentionally produce\nout-of-trim conditions. Examples would be parallel rudder operation in align or engine\nfailure compensation modes, pitch trim operation during the approach/landing to provide\ntrim up/flare spring bias, and pitch trim operation for certain types of speed/Mach trim\nsystems. It is not the intent of this paragraph to require alerts for functions producing\nintentional out-of-trim conditions. Other system indications (for example, mode and\nstatus annunciations) should be provided to make the crew aware of the operation of\nthese functions, where appropriate.",
+                "metadata": {
+                    "page_number": 46,
+                    "document_name": "data/documents\\AC_25_1329-1C_CHG_1_.pdf",
+                    "pipeline_version": "section_chunker_v1",
+                    "source_file": "AC_25_1329-1C_CHG_1_.pdf",
+                    "section": "AC 25.1329-1C",
+                    "document_id": "cbb6e3888d2529e8e728fc28119698fa03151838224c315a7878595a7ed65abf"
+                },
+                "rrf_score": 0.015873015873015872,
+                "semantic_distance": 343.9376220703125,
+                "bm25_score": 0.0
+            }
+        ]
+    },
+    {
+        "question_id": "L3-05",
+        "question": "What changed between MIL-PRF-1N (2011) and MIL-PRF-1N Amendment 1 (2022) in clause 4.1.1, clause 3.7 and the shelf-life paragraph?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "ccac7e468713590bebc53d56c23d62d251cde0d9c849656592039ebbd627ccfe_chunk_000032",
+                "text": "MIL-PRF-1N\nw/AMENDMENT 1\n2",
+                "metadata": {
+                    "page_number": 2,
+                    "source_file": "C418B829B4D04420A41DC9D44678C43A.pdf",
+                    "section": "MIL-PRF-1N",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_id": "ccac7e468713590bebc53d56c23d62d251cde0d9c849656592039ebbd627ccfe",
+                    "document_name": "data/documents\\C418B829B4D04420A41DC9D44678C43A.pdf"
+                },
+                "rrf_score": 0.03252247488101534,
+                "semantic_distance": 346.02972412109375,
+                "bm25_score": 22.643760531636115
+            },
+            {
+                "chunk_id": "ccac7e468713590bebc53d56c23d62d251cde0d9c849656592039ebbd627ccfe_chunk_000002",
+                "text": "MIL-PRF-1N\nw/AMENDMENT 1",
+                "metadata": {
+                    "page_number": 1,
+                    "document_id": "ccac7e468713590bebc53d56c23d62d251cde0d9c849656592039ebbd627ccfe",
+                    "section": "MIL-PRF-1N",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\C418B829B4D04420A41DC9D44678C43A.pdf",
+                    "source_file": "C418B829B4D04420A41DC9D44678C43A.pdf"
+                },
+                "rrf_score": 0.031099324975891997,
+                "semantic_distance": 346.49810791015625,
+                "bm25_score": 23.00266057755215
+            },
+            {
+                "chunk_id": "ccac7e468713590bebc53d56c23d62d251cde0d9c849656592039ebbd627ccfe_chunk_000055",
+                "text": "MIL-PRF-1N\nw/AMENDMENT 1\n3",
+                "metadata": {
+                    "document_name": "data/documents\\C418B829B4D04420A41DC9D44678C43A.pdf",
+                    "section": "MIL-PRF-1N",
+                    "pipeline_version": "section_chunker_v1",
+                    "source_file": "C418B829B4D04420A41DC9D44678C43A.pdf",
+                    "document_id": "ccac7e468713590bebc53d56c23d62d251cde0d9c849656592039ebbd627ccfe",
+                    "page_number": 3
+                },
+                "rrf_score": 0.030798389007344232,
+                "semantic_distance": 346.467041015625,
+                "bm25_score": 22.643760531636115
+            },
+            {
+                "chunk_id": "ccac7e468713590bebc53d56c23d62d251cde0d9c849656592039ebbd627ccfe_chunk_000358",
+                "text": "MIL-PRF-1N\nw/AMENDMENT 1\n44",
+                "metadata": {
+                    "section": "MIL-PRF-1N",
+                    "page_number": 44,
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\C418B829B4D04420A41DC9D44678C43A.pdf",
+                    "document_id": "ccac7e468713590bebc53d56c23d62d251cde0d9c849656592039ebbd627ccfe",
+                    "source_file": "C418B829B4D04420A41DC9D44678C43A.pdf"
+                },
+                "rrf_score": 0.016129032258064516,
+                "semantic_distance": 346.30389404296875,
+                "bm25_score": 0.0
+            },
+            {
+                "chunk_id": "ccac7e468713590bebc53d56c23d62d251cde0d9c849656592039ebbd627ccfe_chunk_000483",
+                "text": "MIL-PRF-1N\nw/AMENDMENT 1\n76",
+                "metadata": {
+                    "source_file": "C418B829B4D04420A41DC9D44678C43A.pdf",
+                    "document_name": "data/documents\\C418B829B4D04420A41DC9D44678C43A.pdf",
+                    "pipeline_version": "section_chunker_v1",
+                    "section": "MIL-PRF-1N",
+                    "page_number": 76,
+                    "document_id": "ccac7e468713590bebc53d56c23d62d251cde0d9c849656592039ebbd627ccfe"
+                },
+                "rrf_score": 0.015873015873015872,
+                "semantic_distance": 346.3522644042969,
+                "bm25_score": 0.0
+            }
+        ]
+    },
+    {
+        "question_id": "L4-01",
+        "question": "Which tests verify the new operating temperature range from ECN-028-006, against which spec revision, and did they pass?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3_chunk_000011",
+                "text": "5. Acceptance\nA unit is acceptable when all safety-critical requirements pass, all other requirements pass or have an approved deviation, and the verification record is signed by Quality Engineering.\nRevision note: Revision B supersedes Rev A. Changes: operating range is now -45 °C to +75 °C; maximum mass is now 2.30 kg; input range is now 20–34 VDC. These changes are fictional and are intended for revision-aware retrieval exercises.",
+                "metadata": {
+                    "document_name": "data/documents\\02_Asterion28_Equipment_Spec_RevB.docx",
+                    "document_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3",
+                    "pipeline_version": "section_chunker_v1",
+                    "source_file": "02_Asterion28_Equipment_Spec_RevB.docx",
+                    "file_type": "docx",
+                    "section": "5. Acceptance"
+                },
+                "rrf_score": 0.03278688524590164,
+                "semantic_distance": 357.72393798828125,
+                "bm25_score": 23.588620611832127
+            },
+            {
+                "chunk_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c_chunk_000002",
+                "text": "Document ID | ECN-028-006\nRevision | A\nIssue date | 2026-10-15\nData status | Fictional training data; not an approved engineering specification",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\04_ECN_028_006_Asterion28.docx",
+                    "source_file": "04_ECN_028_006_Asterion28.docx",
+                    "document_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c",
+                    "section": "SYNTHETIC ENGINEERING TRAINING DOCUMENT",
+                    "content_type": "table",
+                    "file_type": "docx"
+                },
+                "rrf_score": 0.031054405392392875,
+                "semantic_distance": 360.08245849609375,
+                "bm25_score": 18.722572094927347
+            },
+            {
+                "chunk_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a_chunk_000007",
+                "text": "Parameter | Requirement / limit | Verification\nNominal input voltage | 28 VDC | Inspection / test\nOperating input range | 22 VDC to 32 VDC | Test\nOperating ambient temperature | -40 °C to +70 °C | Environmental test\nStorage temperature | -50 °C to +85 °C | Environmental test\nMaximum mass | 2.40 kg | Inspection\nIngress protection | IP54 equivalent | Inspection / test\nPower-on self-test | ≤ 8 seconds | Demonstration",
+                "metadata": {
+                    "document_name": "data/documents\\01_Asterion28_Equipment_Spec_RevA.docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "content_type": "table",
+                    "section": "3.1 Electrical and environmental limits",
+                    "document_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a",
+                    "file_type": "docx",
+                    "source_file": "01_Asterion28_Equipment_Spec_RevA.docx"
+                },
+                "rrf_score": 0.030536130536130537,
+                "semantic_distance": 359.5558166503906,
+                "bm25_score": 16.28895345589872
+            },
+            {
+                "chunk_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3_chunk_000007",
+                "text": "Parameter | Requirement / limit | Verification\nNominal input voltage | 28 VDC | Inspection / test\nOperating input range | 20 VDC to 34 VDC | Test\nOperating ambient temperature | -45 °C to +75 °C | Environmental test\nStorage temperature | -50 °C to +85 °C | Environmental test\nMaximum mass | 2.30 kg | Inspection\nIngress protection | IP54 equivalent | Inspection / test\nPower-on self-test | ≤ 8 seconds | Demonstration",
+                "metadata": {
+                    "section": "3.1 Electrical and environmental limits",
+                    "content_type": "table",
+                    "file_type": "docx",
+                    "document_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3",
+                    "source_file": "02_Asterion28_Equipment_Spec_RevB.docx",
+                    "document_name": "data/documents\\02_Asterion28_Equipment_Spec_RevB.docx",
+                    "pipeline_version": "section_chunker_v1"
+                },
+                "rrf_score": 0.03007688828584351,
+                "semantic_distance": 359.57879638671875,
+                "bm25_score": 16.28895345589872
+            },
+            {
+                "chunk_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c_chunk_000007",
+                "text": "4. Required actions\nUpdate AS28-SPEC-001 from Rev A to Rev B.\nRepeat low- and high-temperature qualification tests.\nUpdate the bill of materials and maintenance parts list.\nRetain Rev A as an archived baseline; do not overwrite historical test evidence.",
+                "metadata": {
+                    "section": "4. Required actions",
+                    "document_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c",
+                    "source_file": "04_ECN_028_006_Asterion28.docx",
+                    "document_name": "data/documents\\04_ECN_028_006_Asterion28.docx",
+                    "file_type": "docx",
+                    "pipeline_version": "section_chunker_v1"
+                },
+                "rrf_score": 0.016129032258064516,
+                "semantic_distance": 359.0517578125,
+                "bm25_score": 0.0
+            }
+        ]
+    },
+    {
+        "question_id": "L4-02",
+        "question": "Are P/N 7741-0032 in the ECN and P/N 7741-0032-K1 in the maintenance manual the same part, and what is the Rev B replacement part number?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "1a40a45f71501d58a11f21329530656c9c5deb377b4f8ddf16c43737c32f09c2_chunk_000005",
+                "text": "Item | Part number / specification | Quantity\nInput filter module | P/N 7741-0048 Rev B | 1\nConnector seal kit | P/N 7741-0032-K1 | 1\nTorque driver | 0.6–2.0 N·m calibrated | 1\nESD wrist strap | IEC 61340-compatible | 1",
+                "metadata": {
+                    "document_id": "1a40a45f71501d58a11f21329530656c9c5deb377b4f8ddf16c43737c32f09c2",
+                    "source_file": "05_Asterion28_Maintenance_Manual_Extract.docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "file_type": "docx",
+                    "document_name": "data/documents\\05_Asterion28_Maintenance_Manual_Extract.docx",
+                    "content_type": "table",
+                    "section": "2. Required tools and parts"
+                },
+                "rrf_score": 0.03278688524590164,
+                "semantic_distance": 360.43267822265625,
+                "bm25_score": 59.0909233162201
+            },
+            {
+                "chunk_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c_chunk_000006",
+                "text": "Item | Before (Rev A) | After (Rev B) | Affected requirement\nOperating temperature | -40 °C to +70 °C | -45 °C to +75 °C | SYS-003\nInput voltage | 22–32 VDC | 20–34 VDC | SYS-002\nMaximum mass | 2.40 kg | 2.30 kg | SYS-005\nPower conditioning module | P/N 7741-0032 Rev A | P/N 7741-0048 Rev B | SYS-002",
+                "metadata": {
+                    "section": "3. Change impact",
+                    "document_name": "data/documents\\04_ECN_028_006_Asterion28.docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "content_type": "table",
+                    "file_type": "docx",
+                    "source_file": "04_ECN_028_006_Asterion28.docx",
+                    "document_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c"
+                },
+                "rrf_score": 0.030621785881252923,
+                "semantic_distance": 361.7696533203125,
+                "bm25_score": 46.05905644823648
+            },
+            {
+                "chunk_id": "dee572f987e09c7b2f9aa358d0d4c67df99cf943267de0babf14be9a75c04a9e_chunk_000006",
+                "text": "3. Configuration control\nConnector pin assignments are controlled by ICD-028 Rev B. Any pin reassignment requires an approved ECN and compatibility review.",
+                "metadata": {
+                    "document_id": "dee572f987e09c7b2f9aa358d0d4c67df99cf943267de0babf14be9a75c04a9e",
+                    "section": "3. Configuration control",
+                    "file_type": "docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\08_Asterion28_Interface_Control_Description.docx",
+                    "source_file": "08_Asterion28_Interface_Control_Description.docx"
+                },
+                "rrf_score": 0.030158730158730156,
+                "semantic_distance": 361.0132141113281,
+                "bm25_score": 24.785749162868775
+            },
+            {
+                "chunk_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c_chunk_000008",
+                "text": "5. Approval and status\nDisposition: Approved for synthetic training scenario. Effective date: 2026-10-15. This ECN is linked to AS28-SPEC-001 Rev B and AS28-TR-022 Rev A.",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "file_type": "docx",
+                    "document_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c",
+                    "document_name": "data/documents\\04_ECN_028_006_Asterion28.docx",
+                    "source_file": "04_ECN_028_006_Asterion28.docx",
+                    "section": "5. Approval and status"
+                },
+                "rrf_score": 0.029631255487269532,
+                "semantic_distance": 361.74920654296875,
+                "bm25_score": 26.19269920445612
+            },
+            {
+                "chunk_id": "ffc286a43bf982ed743edbf5d5db64d037c62001798b460957cc14f85ea52447_chunk_000037",
+                "text": "6.  Record the assembly name and assembly number (where the part was or could be installed).\nRecord additional part numbers on page 3 or on a blank sheet of paper with the same information.  Example:\nPart Name: Strut | Part Number: 1234 | Serial Number: 678 | Quantity: 1 | Assembly Name: Main Landing Gear | Assembly\nNumber: 56789X",
+                "metadata": {
+                    "document_id": "ffc286a43bf982ed743edbf5d5db64d037c62001798b460957cc14f85ea52447",
+                    "source_file": "AC_21-29D.pdf",
+                    "document_name": "data/documents\\AC_21-29D.pdf",
+                    "pipeline_version": "section_chunker_v1",
+                    "page_number": 8,
+                    "section": "6.  Record the assembly name and assembly number (where the part was or could be installed)."
+                },
+                "rrf_score": 0.029631255487269532,
+                "semantic_distance": 361.4805603027344,
+                "bm25_score": 26.001603279086485
+            }
+        ]
+    },
+    {
+        "question_id": "L4-03",
+        "question": "Which hazard covers unexpected relay activation, what controls it, and is there a fault-injection verification record?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "d53dcae4fcda46d81e97e0ae200857843799d7d01c328261af173ed0e3a0e413_chunk_000005",
+                "text": "Hazard ID | Hazardous condition | Initial risk | Mitigation / control | Residual risk\nHAZ-01 | Unexpected relay activation during internal fault | High | SYS-015 inhibits relay activation; verify by fault injection | Low\nHAZ-02 | Electric shock during maintenance | Medium | Isolate supply; verify less than 1 VDC before access | Low\nHAZ-03 | Thermal damage outside operating range | Medium | Temperature monitoring and operating limits | Low\nHAZ-04 | Incorrect connector polarity | Medium | Keyed connector and polarity protection | Low\nHAZ-05 | Corrupted configuration data | Medium | Checksum validation and controlled maintenance mode | Low",
+                "metadata": {
+                    "source_file": "07_Asterion28_Preliminary_Safety_Assessment.docx",
+                    "document_id": "d53dcae4fcda46d81e97e0ae200857843799d7d01c328261af173ed0e3a0e413",
+                    "pipeline_version": "section_chunker_v1",
+                    "file_type": "docx",
+                    "section": "2. Hazard log",
+                    "document_name": "data/documents\\07_Asterion28_Preliminary_Safety_Assessment.docx",
+                    "content_type": "table"
+                },
+                "rrf_score": 0.03278688524590164,
+                "semantic_distance": 369.9382629394531,
+                "bm25_score": 24.704543365309185
+            },
+            {
+                "chunk_id": "d53dcae4fcda46d81e97e0ae200857843799d7d01c328261af173ed0e3a0e413_chunk_000006",
+                "text": "3. Safety requirements\nSAFE-001: The controller shall enter a defined safe state when a critical internal fault is detected.\nSAFE-002: The controller shall inhibit relay outputs until the power-on self-test has passed.\nSAFE-003: Maintenance personnel shall verify isolation before enclosure access.\nSAFE-004: Safety-related test failures shall be escalated to the project safety lead within one working day.\nSAFE-005: Each hazard control shall be linked to at least one verification record.",
+                "metadata": {
+                    "source_file": "07_Asterion28_Preliminary_Safety_Assessment.docx",
+                    "document_id": "d53dcae4fcda46d81e97e0ae200857843799d7d01c328261af173ed0e3a0e413",
+                    "section": "3. Safety requirements",
+                    "document_name": "data/documents\\07_Asterion28_Preliminary_Safety_Assessment.docx",
+                    "file_type": "docx",
+                    "pipeline_version": "section_chunker_v1"
+                },
+                "rrf_score": 0.03225806451612903,
+                "semantic_distance": 372.28021240234375,
+                "bm25_score": 19.33210617063112
+            },
+            {
+                "chunk_id": "ffc286a43bf982ed743edbf5d5db64d037c62001798b460957cc14f85ea52447_chunk_000040",
+                "text": "9.   Record a brief narrative stating why you believe the part is not approved.  Include a description of the part (improper\nconfiguration, suspect marking, different material, etc.), where it was obtained, and what type of documentation was supplied with it.",
+                "metadata": {
+                    "document_id": "ffc286a43bf982ed743edbf5d5db64d037c62001798b460957cc14f85ea52447",
+                    "source_file": "AC_21-29D.pdf",
+                    "section": "9.   Record a brief narrative stating why you believe the part is not approved.  Include a description of the part (improper",
+                    "document_name": "data/documents\\AC_21-29D.pdf",
+                    "page_number": 8,
+                    "pipeline_version": "section_chunker_v1"
+                },
+                "rrf_score": 0.015873015873015872,
+                "semantic_distance": null,
+                "bm25_score": 17.424994223883225
+            },
+            {
+                "chunk_id": "8eeb4887a4dc57a23049da7dd2ed556833cf98e214b240468d987873164ff688_chunk_000976",
+                "text": "6.4.1.2.4  Prepare for Technical Risk Mitigation\nThis includes selecting the risks that will be mitigated\nand more closely monitored, identifying the risk level\nor threshold that will trigger a risk mitigation action\nplan, and identifying for each risk which stakeholders\nwill need to be informed that a mitigation/contin­\ngency action is determined as well as which organi­\nzations will need to become involved to perform the\nmitigation/contingency action.\n6.4.1.2.5  \u0007Monitor the Status of Each Technical Risk\nPeriodically\nRisk status will need to be monitored periodically at\na frequency identified in the risk plan. Risks that are\napproaching the trigger thresholds will be monitored\non a more frequent basis. Reports of the status are\nmade to the appropriate program/project manage­\nment or board for communication and for decisions\nwhether to trigger a mitigation action early. Risk sta­\ntus will also be reported at most life cycle reviews.\n6.4.1.2.6  \u0007Implement Technical Risk Mitigation and\nContingency Action Plans as Triggered\nWhen the applicable thresholds are triggered, the\ntechnical risk mitigation and contingency action\nplans are implemented. This includes monitoring the\nresults of the action plan implementation and mod­\nifying them as necessary, continuing the mitigation\nuntil the residual risk and/or consequence impacts\nare acceptable, and communicating the actions and\nresults to the identified stakeholders. Action plan\nreports are prepared and results reported at appropri­\nate boards and at life cycle reviews.",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "source_file": "nasa_systems_engineering_handbook_0.pdf",
+                    "document_name": "data/documents\\nasa_systems_engineering_handbook_0.pdf",
+                    "document_id": "8eeb4887a4dc57a23049da7dd2ed556833cf98e214b240468d987873164ff688",
+                    "section": "6.4.1.2.4  Prepare for Technical Risk Mitigation",
+                    "page_number": 153
+                },
+                "rrf_score": 0.015873015873015872,
+                "semantic_distance": 374.49102783203125,
+                "bm25_score": 0.0
+            },
+            {
+                "chunk_id": "8eeb4887a4dc57a23049da7dd2ed556833cf98e214b240468d987873164ff688_chunk_001541",
+                "text": "3.0  Integration Strategy\nThis section tells the reader what the high-level plan for\nintegration is and, most importantly, why the integra­\ntion plan is structured the way it is. The integration plan\nis subject to several, sometimes conflicting, constraints.\nAlso, it is one part of the larger process of build, inte­\ngrate, verify, and deploy, all of which should be syn­\nchronized to support the same project strategy. So, for\neven a moderately complex project, the integration strat­\negy, which is based on a clear and concise statement of\nthe project’s goals and objectives, is described here at a\nhigh but all-inclusive level. It may also be necessary to\ndescribe the analysis of alternative strategies to make it\nclear why this particular strategy was selected.\nThe same strategy is the basis for the build plan, the\nverification plan, and the deployment plan. This section\ncovers and describes each step in the integration process.\nIt describes what components are integrated at each step\nand gives a general idea of what threads of the opera­\ntional capabilities (requirements) are covered. It ties the\nplan to the previously identified goals and objectives so\nthe stakeholders can understand the rationale for each\nintegration step. This summary-level description also\ndefines the schedule for all the integration efforts.",
+                "metadata": {
+                    "document_name": "data/documents\\nasa_systems_engineering_handbook_0.pdf",
+                    "page_number": 225,
+                    "pipeline_version": "section_chunker_v1",
+                    "document_id": "8eeb4887a4dc57a23049da7dd2ed556833cf98e214b240468d987873164ff688",
+                    "section": "3.0  Integration Strategy",
+                    "source_file": "nasa_systems_engineering_handbook_0.pdf"
+                },
+                "rrf_score": 0.015625,
+                "semantic_distance": null,
+                "bm25_score": 16.586992385539748
+            }
+        ]
+    },
+    {
+        "question_id": "L4-04",
+        "question": "What harness length do the EMC plan and the ICD specify, what do the EMC results trace to, and does that cover every test in the plan?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "b14b050375fe4164e4779350377fab2114b943e5443af686b79bf413a2131812_chunk_000003",
+                "text": "1. Purpose\nDefines a fictional bench-level EMC verification plan for the Asterion-28 controller. Limits below are project-specific training values and are not claimed to reproduce any military or regulatory standard.",
+                "metadata": {
+                    "file_type": "docx",
+                    "section": "1. Purpose",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\06_Asterion28_EMC_Test_Plan.docx",
+                    "document_id": "b14b050375fe4164e4779350377fab2114b943e5443af686b79bf413a2131812",
+                    "source_file": "06_Asterion28_EMC_Test_Plan.docx"
+                },
+                "rrf_score": 0.031754032258064516,
+                "semantic_distance": 366.43609619140625,
+                "bm25_score": 29.914519544393315
+            },
+            {
+                "chunk_id": "8eeb4887a4dc57a23049da7dd2ed556833cf98e214b240468d987873164ff688_chunk_001535",
+                "text": "NASA SYSTEMS ENGINEERING HANDBOOK\nAppendix H: Integration Plan Outline\nH.1\t Purpose\nThe integration plan defines the integration and ver­\nification strategies for a project interface with the\nsystem design and decomposition into the lower-level\nelements.1 The integration plan is structured to bring\nthe elements together to assemble each subsystem\nand to bring all of the subsystems together to assem­\nble the system/product. The primary purposes of the\nintegration plan are: (1) to describe this coordinated\nintegration effort that supports the implementation\nstrategy, (2) to describe for the participants what\nneeds to be done in each integration step, and (3) to\nidentify the required resources and when and where\nthey will be needed.\nH.2\tQuestions/Checklist\n•\t Does the integration plan include and cover inte­\ngration of all of the components and subsystems\nof the project, either developed or purchased?\n•\t Does the integration plan account for all exter­\nnal systems to be integrated with the system (for\nexample, communications networks, field equip­\nment, other complete systems owned by the gov­\nernment or owned by other government agencies)?\n•\t Does the integration plan fully support the imple­\nmentation strategy, for example, when and where\nthe subsystems and system are to be used?\n1  \u0007The material in this appendix is adapted from Federal\nHighway Administration and CalTrans, Systems Engineering\nGuidebook for ITS, Version 2.0.\n•\t Does the integration plan mesh with the verifica­\ntion plan?\n•\t For each integration step, does the integration\nplan define what components and subsystems are\nto be integrated?\n•\t For each integration step, does the integration\nplan identify all the needed participants and\ndefine what their roles and responsibilities are?\n•\t Does the integration plan establish the sequence",
+                "metadata": {
+                    "section": "NASA SYSTEMS ENGINEERING HANDBOOK",
+                    "document_name": "data/documents\\nasa_systems_engineering_handbook_0.pdf",
+                    "pipeline_version": "section_chunker_v1",
+                    "source_file": "nasa_systems_engineering_handbook_0.pdf",
+                    "document_id": "8eeb4887a4dc57a23049da7dd2ed556833cf98e214b240468d987873164ff688",
+                    "page_number": 224
+                },
+                "rrf_score": 0.01639344262295082,
+                "semantic_distance": null,
+                "bm25_score": 31.91963888996623
+            },
+            {
+                "chunk_id": "b14b050375fe4164e4779350377fab2114b943e5443af686b79bf413a2131812_chunk_000006",
+                "text": "3. Requirements\nEMC-001: The test laboratory shall record calibration status for all measurement equipment.\nEMC-002: The test setup shall use the production-equivalent harness length of 1.5 m ± 0.1 m.\nEMC-003: The controller shall remain in its defined safe state during susceptibility testing.\nEMC-004: The test report shall include ambient temperature, humidity, cable routing and equipment serial numbers.\nEMC-005: Any limit exceedance shall be linked to a corrective-action record.",
+                "metadata": {
+                    "source_file": "06_Asterion28_EMC_Test_Plan.docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_id": "b14b050375fe4164e4779350377fab2114b943e5443af686b79bf413a2131812",
+                    "document_name": "data/documents\\06_Asterion28_EMC_Test_Plan.docx",
+                    "file_type": "docx",
+                    "section": "3. Requirements"
+                },
+                "rrf_score": 0.01639344262295082,
+                "semantic_distance": 362.9757080078125,
+                "bm25_score": 0.0
+            },
+            {
+                "chunk_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a_chunk_000004",
+                "text": "2. Applicable documents\nICD-028 Rev B — Asterion-28 Interface Control Description (synthetic).\nEMC-TP-014 Rev A — Electromagnetic Compatibility Test Plan (synthetic).\nQTP-028 Rev A — Qualification Test Procedure (synthetic).",
+                "metadata": {
+                    "file_type": "docx",
+                    "document_name": "data/documents\\01_Asterion28_Equipment_Spec_RevA.docx",
+                    "source_file": "01_Asterion28_Equipment_Spec_RevA.docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "section": "2. Applicable documents",
+                    "document_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a"
+                },
+                "rrf_score": 0.016129032258064516,
+                "semantic_distance": 365.1563720703125,
+                "bm25_score": 0.0
+            },
+            {
+                "chunk_id": "8eeb4887a4dc57a23049da7dd2ed556833cf98e214b240468d987873164ff688_chunk_001369",
+                "text": "1.\t Specific: Objectives should aim at results and\nreflect what the system needs to do, but they don’t\noutline how to implement the solution. They need\nto be specific enough to provide clear direction, so\ndevelopers, customers, and testers can understand\nthem.",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "page_number": 196,
+                    "document_id": "8eeb4887a4dc57a23049da7dd2ed556833cf98e214b240468d987873164ff688",
+                    "source_file": "nasa_systems_engineering_handbook_0.pdf",
+                    "section": "1.\t Specific: Objectives should aim at results and",
+                    "document_name": "data/documents\\nasa_systems_engineering_handbook_0.pdf"
+                },
+                "rrf_score": 0.015873015873015872,
+                "semantic_distance": null,
+                "bm25_score": 28.118888246437418
+            }
+        ]
+    },
+    {
+        "question_id": "L4-05",
+        "question": "The specification verifies POST by Demonstration. How does the NASA handbook distinguish demonstration from test, and what POST times are recorded?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "8eeb4887a4dc57a23049da7dd2ed556833cf98e214b240468d987873164ff688_chunk_001565",
+                "text": "4.2.3  Demonstration\nDefines what this verification method means (See\nAppendix B of this handbook) and how it will be applied\nto this system.",
+                "metadata": {
+                    "document_id": "8eeb4887a4dc57a23049da7dd2ed556833cf98e214b240468d987873164ff688",
+                    "pipeline_version": "section_chunker_v1",
+                    "section": "4.2.3  Demonstration",
+                    "source_file": "nasa_systems_engineering_handbook_0.pdf",
+                    "page_number": 227,
+                    "document_name": "data/documents\\nasa_systems_engineering_handbook_0.pdf"
+                },
+                "rrf_score": 0.03252247488101534,
+                "semantic_distance": 379.71478271484375,
+                "bm25_score": 25.515380240954887
+            },
+            {
+                "chunk_id": "8eeb4887a4dc57a23049da7dd2ed556833cf98e214b240468d987873164ff688_chunk_001595",
+                "text": "6.1.2.4  Verification Demonstration\nThis section describes the verifications that will be per­\nformed for this end item by demonstration.",
+                "metadata": {
+                    "document_name": "data/documents\\nasa_systems_engineering_handbook_0.pdf",
+                    "pipeline_version": "section_chunker_v1",
+                    "page_number": 230,
+                    "section": "6.1.2.4  Verification Demonstration",
+                    "source_file": "nasa_systems_engineering_handbook_0.pdf",
+                    "document_id": "8eeb4887a4dc57a23049da7dd2ed556833cf98e214b240468d987873164ff688"
+                },
+                "rrf_score": 0.031009615384615385,
+                "semantic_distance": 379.93572998046875,
+                "bm25_score": 19.661254946066812
+            },
+            {
+                "chunk_id": "8eeb4887a4dc57a23049da7dd2ed556833cf98e214b240468d987873164ff688_chunk_001574",
+                "text": "4.2.3  Demonstration\nDefines what this validation method means (See\nAppendix B of this handbook) and how it will be applied\nto this system.",
+                "metadata": {
+                    "source_file": "nasa_systems_engineering_handbook_0.pdf",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_id": "8eeb4887a4dc57a23049da7dd2ed556833cf98e214b240468d987873164ff688",
+                    "document_name": "data/documents\\nasa_systems_engineering_handbook_0.pdf",
+                    "page_number": 228,
+                    "section": "4.2.3  Demonstration"
+                },
+                "rrf_score": 0.0304147465437788,
+                "semantic_distance": 380.39691162109375,
+                "bm25_score": 25.515380240954887
+            },
+            {
+                "chunk_id": "8eeb4887a4dc57a23049da7dd2ed556833cf98e214b240468d987873164ff688_chunk_001600",
+                "text": "6.1.3.4  Validation by Demonstration\nThis section describes the validations that will be per­\nformed for this end item by demonstration.",
+                "metadata": {
+                    "document_id": "8eeb4887a4dc57a23049da7dd2ed556833cf98e214b240468d987873164ff688",
+                    "source_file": "nasa_systems_engineering_handbook_0.pdf",
+                    "section": "6.1.3.4  Validation by Demonstration",
+                    "document_name": "data/documents\\nasa_systems_engineering_handbook_0.pdf",
+                    "pipeline_version": "section_chunker_v1",
+                    "page_number": 230
+                },
+                "rrf_score": 0.03036576949620428,
+                "semantic_distance": 380.30767822265625,
+                "bm25_score": 20.295629991574827
+            },
+            {
+                "chunk_id": "8eeb4887a4dc57a23049da7dd2ed556833cf98e214b240468d987873164ff688_chunk_000711",
+                "text": "METHODS OF VERIFICATION\nvisual inspection of the arming pin flag can be used to determine if this requirement was met. Inspection can\ninclude inspection of drawings, documents, or other records.\nTest: The use of an end product to obtain detailed data needed to verify performance or provide sufficient\ninformation to verify performance through further analysis. Testing can be conducted on final end products,\nbreadboards, brassboards, or prototypes. Testing produces data at discrete points for each specified\nrequirement under controlled conditions and is the most resource-intensive verification technique. As the\nsaying goes, “Test as you fly, and fly as you test.” (See Section 5.3.2.5 in the NASA Expanded Guidance for\nSystems Engineering at https://nen.nasa.gov/web/se/doc-repository)\nOutcomes of verification preparation include the\nfollowing:\n•\t The verification plan, approved procedures, and\nan appropriate baseline set of specified require­\nments and supporting configuration documenta­\ntion is available and on hand;\n•\t Articles/models to be verified and verification-en­\nabling products are on hand, assembled, and\nintegrated with the verification environment\naccording to verification plans and schedules;\n•\t The resources (funding, facilities, and people\nincluding appropriately skilled operators) needed",
+                "metadata": {
+                    "page_number": 103,
+                    "document_id": "8eeb4887a4dc57a23049da7dd2ed556833cf98e214b240468d987873164ff688",
+                    "source_file": "nasa_systems_engineering_handbook_0.pdf",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\nasa_systems_engineering_handbook_0.pdf",
+                    "section": "METHODS OF VERIFICATION"
+                },
+                "rrf_score": 0.01639344262295082,
+                "semantic_distance": 379.02337646484375,
+                "bm25_score": 0.0
+            }
+        ]
+    },
+    {
+        "question_id": "L5-01",
+        "question": "What is the predicted MTBF of the Asterion-28 controller?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a_chunk_000003",
+                "text": "1. Purpose and scope\nThis fictional specification defines functional, electrical, mechanical, environmental, safety and verification requirements for the Asterion-28 controller used in a laboratory ground-support test rig.",
+                "metadata": {
+                    "source_file": "01_Asterion28_Equipment_Spec_RevA.docx",
+                    "document_name": "data/documents\\01_Asterion28_Equipment_Spec_RevA.docx",
+                    "file_type": "docx",
+                    "document_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a",
+                    "section": "1. Purpose and scope",
+                    "pipeline_version": "section_chunker_v1"
+                },
+                "rrf_score": 0.03177805800756621,
+                "semantic_distance": 390.7641296386719,
+                "bm25_score": 15.560680065667334
+            },
+            {
+                "chunk_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3_chunk_000003",
+                "text": "1. Purpose and scope\nThis fictional specification defines functional, electrical, mechanical, environmental, safety and verification requirements for the Asterion-28 controller used in a laboratory ground-support test rig.",
+                "metadata": {
+                    "source_file": "02_Asterion28_Equipment_Spec_RevB.docx",
+                    "section": "1. Purpose and scope",
+                    "document_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\02_Asterion28_Equipment_Spec_RevB.docx",
+                    "file_type": "docx"
+                },
+                "rrf_score": 0.03128054740957967,
+                "semantic_distance": 390.7641296386719,
+                "bm25_score": 15.560680065667334
+            },
+            {
+                "chunk_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c_chunk_000001",
+                "text": "SYNTHETIC ENGINEERING TRAINING DOCUMENT\nEngineering Change Notice — Asterion-28 Controller",
+                "metadata": {
+                    "document_name": "data/documents\\04_ECN_028_006_Asterion28.docx",
+                    "document_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c",
+                    "section": "SYNTHETIC ENGINEERING TRAINING DOCUMENT",
+                    "file_type": "docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "source_file": "04_ECN_028_006_Asterion28.docx"
+                },
+                "rrf_score": 0.031024531024531024,
+                "semantic_distance": 392.9699401855469,
+                "bm25_score": 18.122884898936597
+            },
+            {
+                "chunk_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a_chunk_000001",
+                "text": "SYNTHETIC ENGINEERING TRAINING DOCUMENT\nAsterion-28 Environmental Controller — Equipment Specification",
+                "metadata": {
+                    "source_file": "01_Asterion28_Equipment_Spec_RevA.docx",
+                    "document_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a",
+                    "document_name": "data/documents\\01_Asterion28_Equipment_Spec_RevA.docx",
+                    "file_type": "docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "section": "SYNTHETIC ENGINEERING TRAINING DOCUMENT"
+                },
+                "rrf_score": 0.030886196246139225,
+                "semantic_distance": 393.9588623046875,
+                "bm25_score": 18.122884898936597
+            },
+            {
+                "chunk_id": "b14b050375fe4164e4779350377fab2114b943e5443af686b79bf413a2131812_chunk_000003",
+                "text": "1. Purpose\nDefines a fictional bench-level EMC verification plan for the Asterion-28 controller. Limits below are project-specific training values and are not claimed to reproduce any military or regulatory standard.",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "section": "1. Purpose",
+                    "document_name": "data/documents\\06_Asterion28_EMC_Test_Plan.docx",
+                    "file_type": "docx",
+                    "source_file": "06_Asterion28_EMC_Test_Plan.docx",
+                    "document_id": "b14b050375fe4164e4779350377fab2114b943e5443af686b79bf413a2131812"
+                },
+                "rrf_score": 0.030798389007344232,
+                "semantic_distance": 390.974365234375,
+                "bm25_score": 15.036705034234693
+            }
+        ]
+    },
+    {
+        "question_id": "L5-02",
+        "question": "What result did AS28-TR-022 record for the storage-temperature test (-50 to +85 °C)?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a_chunk_000007",
+                "text": "Parameter | Requirement / limit | Verification\nNominal input voltage | 28 VDC | Inspection / test\nOperating input range | 22 VDC to 32 VDC | Test\nOperating ambient temperature | -40 °C to +70 °C | Environmental test\nStorage temperature | -50 °C to +85 °C | Environmental test\nMaximum mass | 2.40 kg | Inspection\nIngress protection | IP54 equivalent | Inspection / test\nPower-on self-test | ≤ 8 seconds | Demonstration",
+                "metadata": {
+                    "source_file": "01_Asterion28_Equipment_Spec_RevA.docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "file_type": "docx",
+                    "document_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a",
+                    "content_type": "table",
+                    "document_name": "data/documents\\01_Asterion28_Equipment_Spec_RevA.docx",
+                    "section": "3.1 Electrical and environmental limits"
+                },
+                "rrf_score": 0.03252247488101534,
+                "semantic_distance": 371.5692138671875,
+                "bm25_score": 20.857960171535332
+            },
+            {
+                "chunk_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3_chunk_000007",
+                "text": "Parameter | Requirement / limit | Verification\nNominal input voltage | 28 VDC | Inspection / test\nOperating input range | 20 VDC to 34 VDC | Test\nOperating ambient temperature | -45 °C to +75 °C | Environmental test\nStorage temperature | -50 °C to +85 °C | Environmental test\nMaximum mass | 2.30 kg | Inspection\nIngress protection | IP54 equivalent | Inspection / test\nPower-on self-test | ≤ 8 seconds | Demonstration",
+                "metadata": {
+                    "content_type": "table",
+                    "document_name": "data/documents\\02_Asterion28_Equipment_Spec_RevB.docx",
+                    "document_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3",
+                    "source_file": "02_Asterion28_Equipment_Spec_RevB.docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "section": "3.1 Electrical and environmental limits",
+                    "file_type": "docx"
+                },
+                "rrf_score": 0.0315136476426799,
+                "semantic_distance": 371.6611633300781,
+                "bm25_score": 20.857960171535332
+            },
+            {
+                "chunk_id": "122b1f4571ed4982d700e2fcae3077c08e83178c097f72d343232a5fe66cdfc0_chunk_000005",
+                "text": "Test ID | Condition | Requirement references | Result\nTV-01 | Low-temperature operation at -45 °C for 4 h | SYS-003 | PASS\nTV-02 | High-temperature operation at +75 °C for 4 h | SYS-003 | PASS\nTV-03 | Input sweep from 20 VDC to 34 VDC | SYS-002 | PASS\nTV-04 | Random vibration, 5 g RMS, 10–500 Hz, 30 min/axis | SYS-016 | PASS\nTV-05 | Shock, 20 g, 11 ms half-sine | SYS-017 | PASS\nTV-06 | Power-on self-test timing | SYS-013 | PASS — 6.4 s\nTV-07 | Mass measurement | SYS-005 | PASS — 2.27 kg\nTV-08 | Event log retention | SYS-011 | PASS — 500 records retained",
+                "metadata": {
+                    "content_type": "table",
+                    "file_type": "docx",
+                    "document_id": "122b1f4571ed4982d700e2fcae3077c08e83178c097f72d343232a5fe66cdfc0",
+                    "section": "2. Test conditions",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\03_Asterion28_Qualification_Test_Report.docx",
+                    "source_file": "03_Asterion28_Qualification_Test_Report.docx"
+                },
+                "rrf_score": 0.01639344262295082,
+                "semantic_distance": 370.3328552246094,
+                "bm25_score": 0.0
+            },
+            {
+                "chunk_id": "b14b050375fe4164e4779350377fab2114b943e5443af686b79bf413a2131812_chunk_000006",
+                "text": "3. Requirements\nEMC-001: The test laboratory shall record calibration status for all measurement equipment.\nEMC-002: The test setup shall use the production-equivalent harness length of 1.5 m ± 0.1 m.\nEMC-003: The controller shall remain in its defined safe state during susceptibility testing.\nEMC-004: The test report shall include ambient temperature, humidity, cable routing and equipment serial numbers.\nEMC-005: Any limit exceedance shall be linked to a corrective-action record.",
+                "metadata": {
+                    "document_name": "data/documents\\06_Asterion28_EMC_Test_Plan.docx",
+                    "document_id": "b14b050375fe4164e4779350377fab2114b943e5443af686b79bf413a2131812",
+                    "source_file": "06_Asterion28_EMC_Test_Plan.docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "file_type": "docx",
+                    "section": "3. Requirements"
+                },
+                "rrf_score": 0.015873015873015872,
+                "semantic_distance": null,
+                "bm25_score": 13.245663383276565
+            },
+            {
+                "chunk_id": "122b1f4571ed4982d700e2fcae3077c08e83178c097f72d343232a5fe66cdfc0_chunk_000003",
+                "text": "1. Test summary\nTest date: 2026-10-08 to 2026-10-11. Test article: AS28-UNIT-004. Governing specification: AS28-SPEC-001 Rev B. Laboratory: Synthetic Environmental Test Cell 2.",
+                "metadata": {
+                    "source_file": "03_Asterion28_Qualification_Test_Report.docx",
+                    "section": "1. Test summary",
+                    "document_id": "122b1f4571ed4982d700e2fcae3077c08e83178c097f72d343232a5fe66cdfc0",
+                    "file_type": "docx",
+                    "document_name": "data/documents\\03_Asterion28_Qualification_Test_Report.docx",
+                    "pipeline_version": "section_chunker_v1"
+                },
+                "rrf_score": 0.015873015873015872,
+                "semantic_distance": 371.57666015625,
+                "bm25_score": 0.0
+            }
+        ]
+    },
+    {
+        "question_id": "L5-03",
+        "question": "Which firmware version was installed on AS28-UNIT-007 at inspection on 2026-10-14?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "98e38de6e5d98df61ce30cbacfe6c11397cc6043e6b4532780dea9fcbbcb3011_chunk_000003",
+                "text": "1. Inspection record\nInspection date: 2026-10-14. Unit serial number: AS28-UNIT-007. Applicable baseline: AS28-SPEC-001 Rev B.",
+                "metadata": {
+                    "source_file": "09_Asterion28_Inspection_Acceptance_Report.docx",
+                    "document_id": "98e38de6e5d98df61ce30cbacfe6c11397cc6043e6b4532780dea9fcbbcb3011",
+                    "section": "1. Inspection record",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\09_Asterion28_Inspection_Acceptance_Report.docx",
+                    "file_type": "docx"
+                },
+                "rrf_score": 0.03278688524590164,
+                "semantic_distance": 371.7933654785156,
+                "bm25_score": 31.005487325615444
+            },
+            {
+                "chunk_id": "1a40a45f71501d58a11f21329530656c9c5deb377b4f8ddf16c43737c32f09c2_chunk_000007",
+                "text": "3.1 Record equipment serial number, current firmware version and active fault codes.",
+                "metadata": {
+                    "source_file": "05_Asterion28_Maintenance_Manual_Extract.docx",
+                    "document_id": "1a40a45f71501d58a11f21329530656c9c5deb377b4f8ddf16c43737c32f09c2",
+                    "pipeline_version": "section_chunker_v1",
+                    "file_type": "docx",
+                    "section": "3.1 Record equipment serial number, current firmware version and active fault codes.",
+                    "document_name": "data/documents\\05_Asterion28_Maintenance_Manual_Extract.docx"
+                },
+                "rrf_score": 0.03036576949620428,
+                "semantic_distance": 376.9925231933594,
+                "bm25_score": 14.717664007793815
+            },
+            {
+                "chunk_id": "ffc286a43bf982ed743edbf5d5db64d037c62001798b460957cc14f85ea52447_chunk_000038",
+                "text": "7.  Record the type of aircraft the part was (or could be) installed on.",
+                "metadata": {
+                    "page_number": 8,
+                    "document_id": "ffc286a43bf982ed743edbf5d5db64d037c62001798b460957cc14f85ea52447",
+                    "pipeline_version": "section_chunker_v1",
+                    "section": "7.  Record the type of aircraft the part was (or could be) installed on.",
+                    "document_name": "data/documents\\AC_21-29D.pdf",
+                    "source_file": "AC_21-29D.pdf"
+                },
+                "rrf_score": 0.016129032258064516,
+                "semantic_distance": null,
+                "bm25_score": 19.711987267822877
+            },
+            {
+                "chunk_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a_chunk_000002",
+                "text": "Document ID | AS28-SPEC-001\nRevision | A\nIssue date | 2026-10-15\nData status | Fictional training data; not an approved engineering specification",
+                "metadata": {
+                    "source_file": "01_Asterion28_Equipment_Spec_RevA.docx",
+                    "document_name": "data/documents\\01_Asterion28_Equipment_Spec_RevA.docx",
+                    "document_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a",
+                    "file_type": "docx",
+                    "content_type": "table",
+                    "section": "SYNTHETIC ENGINEERING TRAINING DOCUMENT",
+                    "pipeline_version": "section_chunker_v1"
+                },
+                "rrf_score": 0.016129032258064516,
+                "semantic_distance": 375.47332763671875,
+                "bm25_score": 0.0
+            },
+            {
+                "chunk_id": "d53dcae4fcda46d81e97e0ae200857843799d7d01c328261af173ed0e3a0e413_chunk_000002",
+                "text": "Document ID | AS28-SSA-009\nRevision | A\nIssue date | 2026-10-15\nData status | Fictional training data; not an approved engineering specification",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "file_type": "docx",
+                    "source_file": "07_Asterion28_Preliminary_Safety_Assessment.docx",
+                    "content_type": "table",
+                    "document_id": "d53dcae4fcda46d81e97e0ae200857843799d7d01c328261af173ed0e3a0e413",
+                    "section": "SYNTHETIC ENGINEERING TRAINING DOCUMENT",
+                    "document_name": "data/documents\\07_Asterion28_Preliminary_Safety_Assessment.docx"
+                },
+                "rrf_score": 0.015873015873015872,
+                "semantic_distance": 375.5238037109375,
+                "bm25_score": 0.0
+            }
+        ]
+    },
+    {
+        "question_id": "L5-04",
+        "question": "What is the maximum anode voltage rating for tube type 2C39 under MIL-PRF-1N?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "a77abaaa80ae18da55b491b10eb0712b3f877a7f4affa7a699637958535588d8_chunk_000079",
+                "text": "3.4.5.2.2  Screen voltage.  Maximum screen voltage may be exceeded when all the following conditions are met:\na.\nThe screen voltage does not exceed the dc anode voltage rating under any operating conditions.\nb.\nThe anode voltage rating is greater than the screen voltage rating.\nc.\nThe average screen dissipation does not exceed values given by the following formula:\nPg2 ≤ Pg2  (max rating)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nrating)\n(",
+                "metadata": {
+                    "pipeline_version": "section_chunker_v1",
+                    "page_number": 5,
+                    "section": "3.4.5.2.2  Screen voltage.  Maximum screen voltage may be exceeded when all the following conditions are met:",
+                    "document_name": "data/documents\\3F566A69F03546BE896FF0F71BFB269E.pdf",
+                    "document_id": "a77abaaa80ae18da55b491b10eb0712b3f877a7f4affa7a699637958535588d8",
+                    "source_file": "3F566A69F03546BE896FF0F71BFB269E.pdf"
+                },
+                "rrf_score": 0.03177805800756621,
+                "semantic_distance": 343.6031494140625,
+                "bm25_score": 32.49948563585553
+            },
+            {
+                "chunk_id": "ccac7e468713590bebc53d56c23d62d251cde0d9c849656592039ebbd627ccfe_chunk_000075",
+                "text": "3.4.5.2.1  Anode voltage.  Unless otherwise specified, the average anode voltage (averaging time 0.1 second) should\nnot exceed the maximum rated dc anode voltage; and the peak positive anode voltage should not exceed twice the\nmaximum rated dc anode voltage.\nSource: https://assist.dla.mil -- Downloaded: 2026-11-18T07:58Z\nCheck the source to verify that this is the current version before use.",
+                "metadata": {
+                    "page_number": 4,
+                    "document_name": "data/documents\\C418B829B4D04420A41DC9D44678C43A.pdf",
+                    "document_id": "ccac7e468713590bebc53d56c23d62d251cde0d9c849656592039ebbd627ccfe",
+                    "section": "3.4.5.2.1  Anode voltage.  Unless otherwise specified, the average anode voltage (averaging time 0.1 second) should",
+                    "pipeline_version": "section_chunker_v1",
+                    "source_file": "C418B829B4D04420A41DC9D44678C43A.pdf"
+                },
+                "rrf_score": 0.03177805800756621,
+                "semantic_distance": 342.4159240722656,
+                "bm25_score": 23.751444985531435
+            },
+            {
+                "chunk_id": "a77abaaa80ae18da55b491b10eb0712b3f877a7f4affa7a699637958535588d8_chunk_000077",
+                "text": "3.4.5.2.1  Anode voltage.  Unless otherwise specified, the average anode voltage (averaging time 0.1 second) should\nnot exceed the maximum rated dc anode voltage; and the peak positive anode voltage should not exceed twice the\nmaximum rated dc anode voltage.\nSource: https://assist.dla.mil -- Downloaded: 2026-11-18T08:00Z\nCheck the source to verify that this is the current version before use.",
+                "metadata": {
+                    "document_id": "a77abaaa80ae18da55b491b10eb0712b3f877a7f4affa7a699637958535588d8",
+                    "page_number": 4,
+                    "pipeline_version": "section_chunker_v1",
+                    "document_name": "data/documents\\3F566A69F03546BE896FF0F71BFB269E.pdf",
+                    "section": "3.4.5.2.1  Anode voltage.  Unless otherwise specified, the average anode voltage (averaging time 0.1 second) should",
+                    "source_file": "3F566A69F03546BE896FF0F71BFB269E.pdf"
+                },
+                "rrf_score": 0.031754032258064516,
+                "semantic_distance": 342.4649658203125,
+                "bm25_score": 23.751444985531435
+            },
+            {
+                "chunk_id": "a899e90828216a0bb013464d512926310b8547738f75a77dfa1116e69e4a99cc_chunk_000303",
+                "text": "1SS\nare\nabsolute\nmaximum\nvalues\nfor\nan\nindividual\ntube,\nand\neq.i\npment\nshould\nbe\ndesigned\nwith\nthis\nfact\ni n mind.\ntioweve?,\nthese\nrat\ni .gs\nmay\nbe\nexceed.ai\nonly\nas\nindicated\nin\n6.4.2.1\nand\n6.6.2.2\nwithout\nappreciable\ndeterioration\nin\ntube\nLife.\n6.4.2.1\nAncde\nvoltaqe.\nUnless\notherwise\nspecified,\nthe\naverage\nanode\nvoltage\n(a.eragi”g\ntime\n0.1\nsecond)\nshould\nnot\nexceed\nthe\nmaxi mum rated\nd.\nanode\nvoltage;\nand\nthe\npeak\nposit\ni.e\nancde\nvoltage\nshou(d\nmt\nexceed\ntwice\nthe\nmaximum\nrated\ndc\nancde\nvoltage.\n6.4.2.2\nScreen\n.oltaqe.\nThe\nmaximum\nscreen\nvoltage\nmay\nbe\nGxceeded\nwhen\nall\nthe\nfollowing\nc.mditi.ms\nare\nmet:\n. .\nTl)e\nscreen\nvoltage\ndoes\nnot\nexceed\nthe\nd.\nancde\n.oLtage\nrating\nunder\nmy\n.spepat\ning\nc,>ndi t ions.\nb.\nTl,e\nanode\nvoltage\nrat\ni “g\nis\ngreater\nthan\nthe\nscreen\nvoltage\n?at i“g.\nc.\nTl>e average\nscreen\ndi ssi pat ion\ndoes’\nnot\nexceed\nvalues\ngive”\nby\nthe\nfollowing\nformula:\n.[",
+                "metadata": {
+                    "document_id": "a899e90828216a0bb013464d512926310b8547738f75a77dfa1116e69e4a99cc",
+                    "section": "1SS",
+                    "source_file": "3A7CA095725B48A289905A5AB230AFB5.pdf",
+                    "document_name": "data/documents\\3A7CA095725B48A289905A5AB230AFB5.pdf",
+                    "page_number": 15,
+                    "pipeline_version": "section_chunker_v1"
+                },
+                "rrf_score": 0.03149801587301587,
+                "semantic_distance": 343.1658935546875,
+                "bm25_score": 25.05701722836881
+            },
+            {
+                "chunk_id": "ccac7e468713590bebc53d56c23d62d251cde0d9c849656592039ebbd627ccfe_chunk_000077",
+                "text": "3.4.5.2.2  Screen voltage.  Maximum screen voltage may be exceeded when all the following conditions are met:\na.\nThe screen voltage does not exceed the dc anode voltage rating under any operating conditions.\nb.\nThe anode voltage rating is greater than the screen voltage rating.\nc.\nThe average screen dissipation does not exceed values given by the following formula:\nPg2 ≤ Pg2  (max rating)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nrating)\n(",
+                "metadata": {
+                    "document_id": "ccac7e468713590bebc53d56c23d62d251cde0d9c849656592039ebbd627ccfe",
+                    "source_file": "C418B829B4D04420A41DC9D44678C43A.pdf",
+                    "document_name": "data/documents\\C418B829B4D04420A41DC9D44678C43A.pdf",
+                    "page_number": 5,
+                    "pipeline_version": "section_chunker_v1",
+                    "section": "3.4.5.2.2  Screen voltage.  Maximum screen voltage may be exceeded when all the following conditions are met:"
+                },
+                "rrf_score": 0.03128054740957967,
+                "semantic_distance": 343.6031494140625,
+                "bm25_score": 32.49948563585553
+            }
+        ]
+    },
+    {
+        "question_id": "L5-05",
+        "question": "What maximum mass does Revision C of AS28-SPEC-001 specify?",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3_chunk_000011",
+                "text": "5. Acceptance\nA unit is acceptable when all safety-critical requirements pass, all other requirements pass or have an approved deviation, and the verification record is signed by Quality Engineering.\nRevision note: Revision B supersedes Rev A. Changes: operating range is now -45 °C to +75 °C; maximum mass is now 2.30 kg; input range is now 20–34 VDC. These changes are fictional and are intended for revision-aware retrieval exercises.",
+                "metadata": {
+                    "section": "5. Acceptance",
+                    "pipeline_version": "section_chunker_v1",
+                    "file_type": "docx",
+                    "document_name": "data/documents\\02_Asterion28_Equipment_Spec_RevB.docx",
+                    "document_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3",
+                    "source_file": "02_Asterion28_Equipment_Spec_RevB.docx"
+                },
+                "rrf_score": 0.03200204813108039,
+                "semantic_distance": 391.419189453125,
+                "bm25_score": 16.25271618853412
+            },
+            {
+                "chunk_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a_chunk_000002",
+                "text": "Document ID | AS28-SPEC-001\nRevision | A\nIssue date | 2026-10-15\nData status | Fictional training data; not an approved engineering specification",
+                "metadata": {
+                    "section": "SYNTHETIC ENGINEERING TRAINING DOCUMENT",
+                    "pipeline_version": "section_chunker_v1",
+                    "document_id": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a",
+                    "document_name": "data/documents\\01_Asterion28_Equipment_Spec_RevA.docx",
+                    "content_type": "table",
+                    "source_file": "01_Asterion28_Equipment_Spec_RevA.docx",
+                    "file_type": "docx"
+                },
+                "rrf_score": 0.031099324975891997,
+                "semantic_distance": 393.7852783203125,
+                "bm25_score": 16.478267739110734
+            },
+            {
+                "chunk_id": "f97d96bfe50690a186ea854e73a5af321a08a4c6080546b769456d7421414498_chunk_000086",
+                "text": "OPERATING LIMITATIONS\n1,  Maximum weight must not exceed 8 1150 pounds.",
+                "metadata": {
+                    "source_file": "AC_21-4B.pdf",
+                    "page_number": 8,
+                    "pipeline_version": "section_chunker_v1",
+                    "section": "OPERATING LIMITATIONS",
+                    "document_name": "data/documents\\AC_21-4B.pdf",
+                    "document_id": "f97d96bfe50690a186ea854e73a5af321a08a4c6080546b769456d7421414498"
+                },
+                "rrf_score": 0.01639344262295082,
+                "semantic_distance": 391.2212829589844,
+                "bm25_score": 0.0
+            },
+            {
+                "chunk_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3_chunk_000002",
+                "text": "Document ID | AS28-SPEC-001\nRevision | B\nIssue date | 2026-10-15\nData status | Fictional training data; not an approved engineering specification",
+                "metadata": {
+                    "section": "SYNTHETIC ENGINEERING TRAINING DOCUMENT",
+                    "file_type": "docx",
+                    "source_file": "02_Asterion28_Equipment_Spec_RevB.docx",
+                    "document_id": "b620b505dc48f1ee2ace93de505bbf5ee716e9acbdfe692cdee682062e360bd3",
+                    "document_name": "data/documents\\02_Asterion28_Equipment_Spec_RevB.docx",
+                    "content_type": "table",
+                    "pipeline_version": "section_chunker_v1"
+                },
+                "rrf_score": 0.016129032258064516,
+                "semantic_distance": null,
+                "bm25_score": 16.478267739110734
+            },
+            {
+                "chunk_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c_chunk_000007",
+                "text": "4. Required actions\nUpdate AS28-SPEC-001 from Rev A to Rev B.\nRepeat low- and high-temperature qualification tests.\nUpdate the bill of materials and maintenance parts list.\nRetain Rev A as an archived baseline; do not overwrite historical test evidence.",
+                "metadata": {
+                    "document_id": "4bb6867414d8e16bf499460309c214ef3d0f50693a341bf5d72ba484f7baa63c",
+                    "document_name": "data/documents\\04_ECN_028_006_Asterion28.docx",
+                    "file_type": "docx",
+                    "pipeline_version": "section_chunker_v1",
+                    "section": "4. Required actions",
+                    "source_file": "04_ECN_028_006_Asterion28.docx"
+                },
+                "rrf_score": 0.015873015873015872,
+                "semantic_distance": 392.48138427734375,
+                "bm25_score": 0.0
+            }
+        ]
+    }
+]

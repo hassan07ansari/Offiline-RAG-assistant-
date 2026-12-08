@@ -1,22 +1,13 @@
 {
     "documents": [
         {
-            "document_name": "nasa_systems_engineering_handbook_0.pdf",
-            "file_hash": "8eeb4887a4dc57a23049da7dd2ed556833cf98e214b240468d987873164ff688",
-            "pipeline_version": "section_chunker_v1",
-            "status": "completed",
-            "total_chunks": 2117,
-            "collection": "engineering_documents_v2",
-            "ingested_at": "2026-11-18T08:18:52.134414+00:00"
-        },
-        {
             "document_name": "01_Asterion28_Equipment_Spec_RevA.docx",
             "file_hash": "9b2e9f3ff941e4fc6418cbd9ed972548e8124b18622c7ae4db6a78eb6ca50e2a",
             "pipeline_version": "section_chunker_v1",
             "status": "completed",
             "total_chunks": 12,
             "collection": "engineering_documents_v2",
-            "ingested_at": "2026-11-18T09:22:33.006592+00:00"
+            "ingested_at": "2026-12-08T04:48:49.162351+00:00"
         },
         {
             "document_name": "02_Asterion28_Equipment_Spec_RevB.docx",
@@ -25,7 +16,7 @@
             "status": "completed",
             "total_chunks": 12,
             "collection": "engineering_documents_v2",
-            "ingested_at": "2026-11-18T09:22:34.751688+00:00"
+            "ingested_at": "2026-12-08T04:48:50.494481+00:00"
         },
         {
             "document_name": "03_Asterion28_Qualification_Test_Report.docx",
@@ -34,7 +25,7 @@
             "status": "completed",
             "total_chunks": 8,
             "collection": "engineering_documents_v2",
-            "ingested_at": "2026-11-18T09:22:35.795383+00:00"
+            "ingested_at": "2026-12-08T04:48:51.298200+00:00"
         },
         {
             "document_name": "04_ECN_028_006_Asterion28.docx",
@@ -43,7 +34,7 @@
             "status": "completed",
             "total_chunks": 9,
             "collection": "engineering_documents_v2",
-            "ingested_at": "2026-11-18T09:22:36.720341+00:00"
+            "ingested_at": "2026-12-08T04:48:52.185918+00:00"
         },
         {
             "document_name": "05_Asterion28_Maintenance_Manual_Extract.docx",
@@ -52,7 +43,7 @@
             "status": "completed",
             "total_chunks": 18,
             "collection": "engineering_documents_v2",
-            "ingested_at": "2026-11-18T09:22:38.914704+00:00"
+            "ingested_at": "2026-12-08T04:48:54.347154+00:00"
         },
         {
             "document_name": "06D299DF0D144A12A38A95127A18A4C8.pdf",
@@ -61,7 +52,7 @@
             "status": "completed",
             "total_chunks": 75,
             "collection": "engineering_documents_v2",
-            "ingested_at": "2026-11-18T09:22:48.563884+00:00"
+            "ingested_at": "2026-12-08T04:49:00.168573+00:00"
         },
         {
             "document_name": "06_Asterion28_EMC_Test_Plan.docx",
@@ -70,7 +61,7 @@
             "status": "completed",
             "total_chunks": 8,
             "collection": "engineering_documents_v2",
-            "ingested_at": "2026-11-18T09:22:51.628446+00:00"
+            "ingested_at": "2026-12-08T04:49:00.776060+00:00"
         },
         {
             "document_name": "07_Asterion28_Preliminary_Safety_Assessment.docx",
@@ -79,7 +70,7 @@
             "status": "completed",
             "total_chunks": 8,
             "collection": "engineering_documents_v2",
-            "ingested_at": "2026-11-18T09:22:53.301411+00:00"
+            "ingested_at": "2026-12-08T04:49:01.479613+00:00"
         },
         {
             "document_name": "08_Asterion28_Interface_Control_Description.docx",
@@ -88,7 +79,7 @@
             "status": "completed",
             "total_chunks": 7,
             "collection": "engineering_documents_v2",
-            "ingested_at": "2026-11-18T09:22:54.904671+00:00"
+            "ingested_at": "2026-12-08T04:49:02.129618+00:00"
         },
         {
             "document_name": "09_Asterion28_Inspection_Acceptance_Report.docx",
@@ -97,7 +88,7 @@
             "status": "completed",
             "total_chunks": 8,
             "collection": "engineering_documents_v2",
-            "ingested_at": "2026-11-18T09:22:56.330949+00:00"
+            "ingested_at": "2026-12-08T04:49:02.873889+00:00"
         },
         {
             "document_name": "10_Legacy_APU_Manual_Extract_OCR_Test.docx",
@@ -106,7 +97,7 @@
             "status": "completed",
             "total_chunks": 13,
             "collection": "engineering_documents_v2",
-            "ingested_at": "2026-11-18T09:22:58.228380+00:00"
+            "ingested_at": "2026-12-08T04:49:03.626460+00:00"
         },
         {
             "document_name": "1810.12946.pdf",
@@ -115,7 +106,7 @@
             "status": "completed",
             "total_chunks": 239,
             "collection": "engineering_documents_v2",
-            "ingested_at": "2026-11-18T09:23:56.288249+00:00"
+            "ingested_at": "2026-12-08T04:49:50.232622+00:00"
         },
         {
             "document_name": "3A7CA095725B48A289905A5AB230AFB5.pdf",
@@ -124,7 +115,7 @@
             "status": "completed",
             "total_chunks": 1354,
             "collection": "engineering_documents_v2",
-            "ingested_at": "2026-11-18T09:25:15.384054+00:00"
+            "ingested_at": "2026-12-08T04:51:15.250951+00:00"
         },
         {
             "document_name": "3F566A69F03546BE896FF0F71BFB269E.pdf",
@@ -133,7 +124,7 @@
             "status": "completed",
             "total_chunks": 512,
             "collection": "engineering_documents_v2",
-            "ingested_at": "2026-11-18T09:26:32.583599+00:00"
+            "ingested_at": "2026-12-08T04:52:25.075983+00:00"
         },
         {
             "document_name": "AC_21-29D.pdf",
@@ -142,7 +133,7 @@
             "status": "completed",
             "total_chunks": 100,
             "collection": "engineering_documents_v2",
-            "ingested_at": "2026-11-18T09:26:40.985990+00:00"
+            "ingested_at": "2026-12-08T04:52:33.585386+00:00"
         },
         {
             "document_name": "AC_21-4B.pdf",
@@ -151,7 +142,7 @@
             "status": "completed",
             "total_chunks": 94,
             "collection": "engineering_documents_v2",
-            "ingested_at": "2026-11-18T09:26:48.438936+00:00"
+            "ingested_at": "2026-12-08T04:52:41.509553+00:00"
         },
         {
             "document_name": "AC_21-55.pdf",
@@ -160,7 +151,7 @@
             "status": "completed",
             "total_chunks": 88,
             "collection": "engineering_documents_v2",
-            "ingested_at": "2026-11-18T09:26:55.212206+00:00"
+            "ingested_at": "2026-12-08T04:52:50.757026+00:00"
         },
         {
             "document_name": "AC_25.1329-1C_CHG2.pdf",
@@ -169,7 +160,7 @@
             "status": "completed",
             "total_chunks": 574,
             "collection": "engineering_documents_v2",
-            "ingested_at": "2026-11-18T09:28:39.957244+00:00"
+            "ingested_at": "2026-12-08T04:54:24.303714+00:00"
         },
         {
             "document_name": "AC_25_1329-1C_CHG_1_.pdf",
@@ -178,7 +169,7 @@
             "status": "completed",
             "total_chunks": 691,
             "collection": "engineering_documents_v2",
-            "ingested_at": "2026-11-18T09:30:21.566559+00:00"
+            "ingested_at": "2026-12-08T04:56:05.507810+00:00"
         },
         {
             "document_name": "C418B829B4D04420A41DC9D44678C43A.pdf",
@@ -187,7 +178,16 @@
             "status": "completed",
             "total_chunks": 514,
             "collection": "engineering_documents_v2",
-            "ingested_at": "2026-11-18T09:31:37.666416+00:00"
+            "ingested_at": "2026-12-08T04:57:14.764252+00:00"
+        },
+        {
+            "document_name": "nasa_systems_engineering_handbook_0.pdf",
+            "file_hash": "8eeb4887a4dc57a23049da7dd2ed556833cf98e214b240468d987873164ff688",
+            "pipeline_version": "section_chunker_v1",
+            "status": "completed",
+            "total_chunks": 2117,
+            "collection": "engineering_documents_v2",
+            "ingested_at": "2026-12-08T05:00:22.104243+00:00"
         }
     ]
 }
