@@ -1,8 +1,12 @@
-
 import requests
 import sys
 import json
 from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+sys.path.append(str(PROJECT_ROOT))
+
+from vector_store import collection_v2
 
 # Add project root so Python can find hybrid_search.py
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
@@ -215,16 +219,116 @@ def run_retrieval_evaluation(questions):
     print("Results saved to:", output_path)
 
 
+
+def find_relevant_chunks(source_evidence):
+
+    all_chunks = collection_v2.get(
+        include=["documents", "metadatas"]
+    )
+
+    relevant_ids = []
+
+    # Split multiple evidence references
+    evidence_references = source_evidence.split(";")
+
+    for evidence in evidence_references:
+
+        evidence = evidence.strip()
+
+        # Handle document + section references
+        if ", Section " in evidence:
+
+            evidence_parts = evidence.split(", Section ", 1)
+
+            source_file = evidence_parts[0].strip()
+            section = evidence_parts[1].strip()
+
+            for chunk_id, metadata in zip(
+                all_chunks["ids"],
+                all_chunks["metadatas"]
+            ):
+
+                if (
+                    metadata.get("source_file") == source_file
+                    and metadata.get("section", "").startswith(section)
+                ):
+                    if chunk_id not in relevant_ids:
+                        relevant_ids.append(chunk_id)
+
+        # Handle document + page references
+        elif ", Page " in evidence:
+
+            evidence_parts = evidence.split(", Page ", 1)
+
+            source_file = evidence_parts[0].strip()
+            page = evidence_parts[1].strip()
+
+            for chunk_id, metadata in zip(
+                all_chunks["ids"],
+                all_chunks["metadatas"]
+            ):
+
+                if (
+                    metadata.get("source_file") == source_file
+                    and str(metadata.get("page_number", "")) == page
+                ):
+                    if chunk_id not in relevant_ids:
+                        relevant_ids.append(chunk_id)
+
+    print("\nTotal relevant chunks:", len(relevant_ids))
+
+    for chunk_id in relevant_ids:
+        print("Matched chunk:", chunk_id)
+
+        print("\n========== MATCHED CHUNK CONTENT ==========")
+
+    for chunk_id, document in zip(
+        all_chunks["ids"],
+        all_chunks["documents"]
+    ):
+        if chunk_id in relevant_ids:
+            print("\nChunk ID:", chunk_id)
+            print("Content:", document)
+
+    return relevant_ids
+
+
+
 if __name__ == "__main__":
 
     questions = load_questions()
     retrieval_results = load_retrieval_results()
 
-    question = questions[0]
-    retrieved = retrieval_results[0]
+    question = questions[1]
+    retrieved = retrieval_results[1]
+
+    if len(questions) != len(retrieval_results):
+        raise ValueError("Question and retrieval result counts do not match.")
+
+    if question["id"] != retrieved["question_id"]:
+        raise ValueError("Question IDs do not match.")
+
 
     print("\nQuestion:", question["question"])
     print("Expected answer:", question["ground_truth"])
+
+    relevant_ids = find_relevant_chunks(
+    question["source_evidence"]
+    )
+
+    print("\nTotal relevant chunks in database:", len(relevant_ids))
+
+    print("\n========== QUESTION EVIDENCE ==========")
+
+    for question in questions:
+        print(
+            question["id"],
+            "| Answerable:", question["answerable"],
+            "| Evidence:", question["source_evidence"]
+        )
+
+    for chunk_id in relevant_ids:
+        print(chunk_id)
 
     for index, chunk in enumerate(
         retrieved["retrieved_chunks"], start=1
@@ -238,5 +342,6 @@ if __name__ == "__main__":
 
         print(f"\nChunk {index}")
         print("Chunk ID:", chunk["chunk_id"])
+        print("Metadata:", chunk["metadata"])
         print("Relevance:", judgement["relevant"])
         print("Reason:", judgement["reason"])
